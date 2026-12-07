@@ -508,3 +508,28 @@ picture{display:block}
 html[lang="en"] body{letter-spacing:.01em;line-height:1.75}
 html[lang="en"] :is(.d1,.d2,.d3,.q,.t-k,h3){letter-spacing:.01em}
 html[lang="en"] .ib{display:inline}
+
+/* 料金のページ（2026-12）。金額は料金のページだけに書く */
+.from{padding:clamp(22px,3vw,34px);border:1px solid rgba(255,255,255,.22);border-radius:16px;background:rgba(255,255,255,.05);color:var(--on-soft)}
+.from p{font-size:15px;line-height:1.8}
+.amt{margin-top:12px;font-size:15px;line-height:1.5;color:var(--ink2)}
+.amt b{font-size:clamp(30px,3vw,38px);font-weight:600;letter-spacing:.02em;color:var(--ink);font-feature-settings:"tnum"}
+.on-navy .amt{color:var(--on-soft)}
+.on-navy .amt b{color:#fff}
+.fees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.fees.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fee{display:flex;flex-direction:column;padding:26px 24px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.fee h3{font-size:18px;letter-spacing:.05em;color:var(--navy)}
+.fee>p:not(.amt),.fee li{margin-top:12px;font-size:15px;line-height:1.8;color:var(--ink2)}
+.fee ul{margin:0;padding-left:1.2em}
+.fee li{margin-top:6px}
+.fee .more{margin-top:auto;padding-top:14px}
+.fee .more p,.fee .more{font-size:14px;color:var(--muted)}
+.tiers{width:100%;margin-top:14px;border-collapse:collapse;font-size:15px;line-height:1.6}
+.tiers th,.tiers td{padding:9px 0;border-bottom:1px solid var(--line);font-weight:400;text-align:left}
+.tiers td{text-align:right;color:var(--ink);font-feature-settings:"tnum";white-space:nowrap}
+.tiers td b{font-weight:600}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;margin-top:48px;padding:clamp(22px,3vw,34px);border:1.5px solid var(--amber-l);border-radius:16px;background:#fff}
+.offer h3{font-size:clamp(18px,1.7vw,22px);color:var(--navy)}
+.offer p{margin-top:8px;color:var(--ink2)}
+@media (max-width:899px){.fees,.fees.two,.offer{grid-template-columns:minmax(0,1fr)}}
