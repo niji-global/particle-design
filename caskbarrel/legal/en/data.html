@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Handling of Customer Data — CASK / BARREL</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fonts/plex-sans-jp.css">
+  <link rel="stylesheet" href="../public.css">
+  <link rel="stylesheet" href="../legal.css">
+</head>
+<body class="legal">
+<a class="legal-skip" href="#legal-main">Skip to the text</a>
+<header class="legal-header"><a href="./">CASK / BARREL terms (list)</a><a href="../data.html" hreflang="ja" lang="ja">日本語（正本）</a></header>
+<main class="legal-main" id="legal-main" data-legal-document="data" data-legal-version="1.0" data-legal-effective="2027-01-01">
+<h1>CASK / BARREL Handling of Customer Data</h1>
+<p class="legal-public" data-public-note>We publish these terms so that you can read them before you apply. The effective date will be set to the day the service starts and shown on this page. When you apply, the version shown under “ご契約” (Contract) in the Management Portal applies.</p>
+<p class="legal-meta">Version 1.0　Effective To be set　Particle design Inc.</p>
+<p class="legal-note">This is a reference translation. The Japanese version governs; if the two differ, the Japanese version prevails.</p>
+<p class="legal-lead">This document forms part of the CASK / BARREL Terms of Service (the “Terms of Service”) and sets out how Particle design Inc. (“we” or “us”) holds Customer Data, how we protect it, and when we delete it. Terms used here have the meanings given in the Terms of Service.</p>
+
+<h2 id="s1">1　Our Role</h2>
+<ol class="legal-items">
+<li>We handle Customer Data as entrusted by the Customer with the provision of the Service. Where Customer Data contains personal information, we also handle it as a party entrusted by the Customer with its handling.</li>
+<li>We handle Customer Data in accordance with the Terms of Service and this document, solely for the Customer.</li>
+</ol>
+
+<h2 id="s2">2　Information We Hold</h2>
+<table>
+<thead><tr><th scope="col">Type</th><th scope="col">Content</th></tr></thead>
+<tbody>
+<tr><td>Records of casks and locations</td><td>Each cask’s number and contents, its location, its link to a tag, stocktake results and the reasons for discrepancies, measured volume and strength, and the history of corrections to these</td></tr>
+<tr><td>Winery and Blending Lab records</td><td>Lots, records of topping up and transfers, samples, records of trials and evaluations, and text notes</td></tr>
+<tr><td>Photos and recordings (when the attachment functions are used)</td><td>Photos attached by Users, and Blending Lab recordings and their transcripts. Location information in photos is removed before storage.</td></tr>
+<tr><td>User information</td><td>Name and email address (kept only in the login roster), an internal number for each User, and roles and permissions</td></tr>
+<tr><td>Device information</td><td>The name and model of approved devices, and approval records. The source IP addresses of approval attempts are kept only after being converted into codes with a key that changes daily. Because that key is deleted after 30 days, once 30 days have passed no one can recover the original address.</td></tr>
+<tr><td>Operation records</td><td>Who (by internal number) did what, and when</td></tr>
+</tbody>
+</table>
+<p class="legal-note">The Service handles numbers and records for telling casks apart, and does not collect information that tracks Users’ location or behavior. The Field App does not use location information, the camera, the microphone or contacts.</p>
+
+<h2 id="s3">3　Use</h2>
+<ol class="legal-items">
+<li>We use Customer Data only to provide the Service (including maintenance, responding to failures, responding to inquiries and ensuring security).</li>
+<li>Except where we have obtained the Customer’s prior written consent, we do not use the content of Customer Data for advertising, sales, statistics, analysis, AI training, or services for other customers.</li>
+<li>The Service does not use analytics tools, advertising, external error tracking or push notifications.</li>
+<li>The Service does not currently send Customer Data to external AI or speech recognition services. If we add a function that does so, we will notify the Customer in advance of the destination and the content, and will send data only after obtaining the Customer’s consent (the consent of the Administrator in the Management Portal and the consent of the User concerned).</li>
+</ol>
+
+<h2 id="s4">4　Storage Location</h2>
+<ol class="legal-items">
+<li>Customer Data (the database, photos and recordings, and backups) is stored in the Tokyo Region (Japan) of Amazon Web Services (“AWS”). Backup copies are also stored in the Tokyo Region of a separate AWS account of ours.</li>
+<li>Communications with the Management Portal and the Field App pass through AWS’s global delivery locations (Amazon CloudFront) and are checked by a mechanism that blocks unauthorized traffic (AWS WAF, whose configuration is located in the US East region) before they reach the servers in Tokyo. Because of this mechanism, AWS processes part of the communications (such as the source IP address, the destination and the request headers) in a US region for a short time.</li>
+<li>Emails with login invitations and temporary passwords are sent using AWS’s standard email sending mechanism (Amazon Cognito).</li>
+</ol>
+
+<h2 id="s5">5　Subcontractors</h2>
+<ol class="legal-items">
+<li>We use the following subcontractor to provide the Service.
+<table>
+<thead><tr><th scope="col">Subcontractor</th><th scope="col">What is entrusted</th><th scope="col">Location</th></tr></thead>
+<tbody><tr><td>Amazon Web Services (AWS)</td><td>Servers, database, storage of attachments, login (Amazon Cognito), emails with login invitations and temporary passwords, backups, and delivery</td><td>Tokyo Region (traffic checks and email sending as described in Section 4)</td></tr></tbody>
+</table></li>
+<li>When we add or change a subcontractor, we will give notice through the Management Portal and by email at least one month in advance. If the Customer cannot agree to this, the Customer may, by notifying us by the day before that date, end the Service Agreement regardless of the deadline in Article 6, paragraph 1 of the Terms of Service, and we will not claim the amount under Article 6, paragraph 4 of the Terms of Service.</li>
+</ol>
+
+<h2 id="s6">6　Security Measures</h2>
+<p>To protect Customer Data, we do the following.</p>
+<ol class="legal-subitems">
+<li>Separation by company: The database separates data by company at the row level so that the records of other customers cannot be read.</li>
+<li>Encryption: Stored data is encrypted with keys we manage (AWS KMS). Communications are encrypted with HTTPS, and communications between the servers and the database are also encrypted with TLS.</li>
+<li>Network separation: The database is placed on a network that cannot be reached directly from the internet.</li>
+<li>Login: Signing in to the Management Portal requires two things: a password and a confirmation code from an authenticator app. User logins are created and disabled by us. There is no entry point for self-registration.</li>
+<li>Devices: Tag inventory registration and linking tags to casks are accepted only from devices approved by the Administrator. Records that the Field App keeps temporarily on a device are stored encrypted.</li>
+<li>Backups: The database is copied daily and stored in a vault, set so that its contents cannot be deleted, in a separate AWS account of ours.</li>
+<li>Logging: Operations on AWS are logged for all regions. Corrections to Customer Data are accumulated as history without deleting the original records.</li>
+<li>Within our company: Work that involves Customer Data is done only by a limited number of our staff, and only when necessary.</li>
+<li>Checks: Before we take custody of the Customer’s actual data, we will complete the configuration of the production environment and a security check. After that, we will also check the components we use for weaknesses and fix any we find.</li>
+</ol>
+
+<h2 id="s7">7　Retention Periods</h2>
+<table>
+<thead><tr><th scope="col">Information</th><th scope="col">Retention period</th></tr></thead>
+<tbody>
+<tr><td>Records of casks and locations, winery and Blending Lab records, photos, and operation records</td><td>During the Service Agreement. After it ends, deleted as set out in Section 9.</td></tr>
+<tr><td>Records of applications and consents, records of logins being created and disabled, records of the functions available, and billing records (not including the content of cask and other records)</td><td>10 years after the Service Agreement ends, as evidence of the contract.</td></tr>
+<tr><td>Records of exports and deletions (when and how much was exported or deleted; not including the content of the records)</td><td>10 years after the Service Agreement ends, as evidence of the contract.</td></tr>
+<tr><td>Blending Lab recordings</td><td>180 days from the day of recording. Deleted automatically after that (transcripts remain as records).</td></tr>
+<tr><td>Deleted photos and recordings</td><td>Kept in a recoverable form for 30 days after deletion, and then deleted in a form that cannot be recovered.</td></tr>
+<tr><td>Login roster (names and email addresses)</td><td>After a User’s login is disabled, kept in a disabled state until the Service Agreement ends. After the Service Agreement ends, deleted as set out in Section 9.</td></tr>
+<tr><td>Logs of how the Service runs</td><td>365 days. IP addresses and User numbers are not recorded in them.</td></tr>
+<tr><td>Access logs for the photo and recording storage (only when the attachment functions are used; these include source IP addresses)</td><td>365 days</td></tr>
+<tr><td>Database backups</td><td>Up to 35 days. Deleted automatically after that.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s8">8　Export and Handover</h2>
+<ol class="legal-items">
+<li>During the Service Agreement, the Administrator can export data such as read verification results in CSV format from the Management Portal. There is currently no function to export all records at once.</li>
+<li>If the Customer needs a copy of all records during the Service Agreement, please consult us.</li>
+<li>Handover after the Service Agreement ends (records as CSV files with the fields we specify, and photos and recordings as files in the format in which they were stored) is as set out in Article 24 of the Terms of Service.</li>
+</ol>
+
+<h2 id="s9">9　Deletion After the Agreement Ends</h2>
+<ol class="legal-items">
+<li>We will delete Customer Data (including the login roster) within 90 days of the day the Review Period under Article 24 of the Terms of Service (90 days from the day after the Service Agreement ends) ends. However, this excludes the records kept as evidence of the contract in the table in Section 7. Even after deletion, backup copies remain for up to 35 days and are then deleted automatically.</li>
+<li>We will notify the Administrator of the deletion date at least 30 days before deletion.</li>
+<li>When we have completed deletion, we will notify the Administrator. If the Customer so requests, we will provide written confirmation that deletion has been completed.</li>
+<li>If the Customer wants deletion sooner, please consult us. If laws and regulations require Customer Data to be retained, we will retain that part and notify the Customer of this.</li>
+</ol>
+
+<h2 id="s10">10　Incidents</h2>
+<ol class="legal-items">
+<li>If we learn that Customer Data has been leaked, lost, damaged or misused, or that this may have happened, we will send a first report to the Administrator within 72 hours at the latest of learning of it. In the first report, we will separate what is known from what is not yet known.</li>
+<li>We will then investigate the cause and the scope of the impact, and inform the Customer of the results and the measures to prevent recurrence.</li>
+<li>If the Customer reports to the Personal Information Protection Commission or notifies the individuals concerned, we will cooperate by providing the information required for this.</li>
+</ol>
+
+<h2 id="s11">11　Verification by the Customer</h2>
+<ol class="legal-items">
+<li>Up to once a year, the Customer may ask questions in writing (including email) about our security measures and our handling of Customer Data. We will answer in writing within 30 days.</li>
+<li>Checks at the Customer’s premises or at our office will be carried out after we and the Customer have agreed on the date, time and scope.</li>
+</ol>
+
+<h2 id="s12">12　Disclosure Required by Law</h2>
+<p>If a court, an investigative authority or any other government agency requests disclosure of Customer Data under laws and regulations, we will notify the Customer in advance to the extent permitted by law, and will disclose only to the extent requested.</p>
+
+<h2 id="s13">13　Changes to This Document</h2>
+<p>Changes to this document are governed by Article 25 of the Terms of Service.</p>
+
+<p class="legal-sign">Particle design Inc.<br>H1O Hamamatsucho 8F Room 818, 1-2-14 Shibadaimon, Minato-ku, Tokyo, Japan<br>Representative Director: Tomohito Wajima<br>Contact: info@particle-design.co.jp</p>
+
+<section aria-labelledby="history">
+<h2 id="history">Revision History</h2>
+<table>
+<thead><tr><th scope="col">Version</th><th scope="col">Effective date</th><th scope="col">Details</th></tr></thead>
+<tbody><tr><td>Version 1.0</td><td>To be set</td><td>Established</td></tr></tbody>
+</table>
+</section>
+</main>
+<footer class="legal-footer"><a href="terms.html">Terms of Service</a><a href="data.html">Customer Data</a><a href="privacy.html">Personal Information</a><a href="support.html">Support Scope</a><a href="early-adopter.html">Early Adopter Conditions</a><a href="./">Terms (list)</a><br>© Particle design Inc.</footer>
+</body>
+</html>

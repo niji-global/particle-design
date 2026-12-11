@@ -1,0 +1,21 @@
+/* 管理ポータルの portal-tokens.css の色の決まり（:root）だけを写した物。legal_copy.py が作る。直さない */
+:root {
+  --p-ground: #F3F5F8;     /* 地 */
+  --p-surface: #FFFFFF;    /* 面（カード・木・小窓） */
+  --p-ink: #0D1726;        /* 本文・題（白地 17.98:1） */
+  --p-ink-2: #364152;      /* 2段目（10.32:1） */
+  --p-muted: #5A6678;      /* 補足（白地 5.82:1。14px 以上だけ） */
+  --p-navy: #15263D;       /* 主ボタン・選んだ行の左の帯・今のメニューの下線 */
+  --p-amber: #9C6620;      /* 本数・液量など樽の値の強調だけ */
+  --p-line: #DCE1E8;       /* 区切り線・木の補助線 */
+  --p-btn-line: #7D8899;   /* 副ボタン・入力欄の枠（3.59:1） */
+  --p-select: #EBF0F6;     /* 選んだ行の面（文字は --p-ink） */
+  --p-ok: #2F6B4F; --p-ok-bg: #E8F3EC;       /* 終わった知らせ */
+  --p-warn: #9A5418; --p-warn-bg: #FBF1E6;   /* 人にしかできないこと */
+  --p-font: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  --p-mono: "IBM Plex Mono", "IBM Plex Sans JP", ui-monospace, Menlo, monospace;
+  --p-radius-hero: 28px;   /* 主役の 1 枚の外枠（見た目の言葉 v3.2 10 章。アプリより 1 段小さく） */
+}
+/* 公開の写しの知らせ（legal_copy.py が足す） */
+.legal-public { background: var(--p-ground); border-radius: 12px; padding: 12px 16px; margin: 0 0 24px; color: var(--p-ink-2); font-size: 15px; }
+.legal-public a { color: var(--p-navy); margin-left: 4px; }

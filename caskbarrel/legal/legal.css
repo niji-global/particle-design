@@ -1,0 +1,42 @@
+/* CASK / BARREL の規約のページ（legal/ と legal/en/）。書体と色は ../portal-tokens.css の値を使い、ここでは組み方だけを決める。
+   印刷しても読めること、文字は 16px（補足は 14px）を下回らないこと、色は本文の黒と紺の2つだけ。 */
+.legal { margin: 0; background: var(--p-ground); color: var(--p-ink); font-family: var(--p-font); font-size: 16px; line-height: 1.85; }
+.legal-skip { position: absolute; left: -9999px; }
+.legal-skip:focus { left: 16px; top: 8px; background: var(--p-surface); padding: 8px 12px; z-index: 1; }
+.legal-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; max-width: 880px; margin: 0 auto; padding: 20px 24px 0; }
+.legal-header a { color: var(--p-navy); }
+.legal-main { max-width: 880px; margin: 16px auto 40px; padding: 32px 40px 40px; background: var(--p-surface); border: 1px solid var(--p-line); border-radius: 18px; }
+.legal-main h1 { font-size: 28px; line-height: 1.4; margin: 0 0 8px; font-weight: 600; }
+.legal-meta { color: var(--p-ink-2); margin: 0 0 24px; }
+.legal-lead { margin: 0 0 24px; }
+.legal-main h2 { font-size: 20px; line-height: 1.5; margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid var(--p-line); font-weight: 600; }
+.legal-main h3 { font-size: 17px; margin: 24px 0 8px; font-weight: 600; }
+.legal-main ol, .legal-main ul { padding-left: 1.6em; margin: 8px 0; }
+.legal-main li { margin: 4px 0; }
+.legal-main ol.legal-items { list-style: none; padding-left: 0; counter-reset: item; }
+.legal-main ol.legal-items > li { counter-increment: item; padding-left: 2em; text-indent: -2em; }
+.legal-main ol.legal-items > li::before { content: counter(item) "　"; }
+.legal-main ol.legal-subitems { list-style: none; padding-left: 1em; counter-reset: sub; text-indent: 0; }
+.legal-main ol.legal-subitems > li { counter-increment: sub; padding-left: 2.4em; text-indent: -2.4em; }
+.legal-main ol.legal-subitems > li::before { content: "(" counter(sub) ")　"; }
+.legal-main table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+.legal-main caption { text-align: left; font-weight: 600; padding: 4px 0; }
+.legal-main th, .legal-main td { border: 1px solid var(--p-line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.legal-main th { background: var(--p-ground); font-weight: 600; }
+.legal-main a { color: var(--p-navy); }
+.legal-note { color: var(--p-ink-2); font-size: 15px; }
+.legal-toc { background: var(--p-ground); border-radius: 14px; padding: 12px 20px; margin: 0 0 24px; }
+.legal-toc ol { columns: 2; column-gap: 32px; }
+.legal-sign { margin-top: 40px; text-align: right; }
+.legal-footer { max-width: 880px; margin: 0 auto 40px; padding: 0 24px; font-size: 14px; color: var(--p-muted); }
+.legal-footer a { color: var(--p-navy); margin-right: 16px; }
+@media (max-width: 640px) {
+  .legal-main { padding: 20px 18px 28px; border-radius: 14px; }
+  .legal-toc ol { columns: 1; }
+}
+@media print {
+  .legal { background: #fff; }
+  .legal-header, .legal-footer, .legal-skip { display: none; }
+  .legal-main { border: 0; margin: 0; padding: 0; max-width: none; }
+  .legal-main a { color: inherit; }
+}
