@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <title>Blending Lab (optional) | CASK / BARREL (beta)</title>
-<meta name="description" content="From the QR code on a bottle to the cask’s background and the previous tasting. From comparing trial blends to the instruction for the warehouse. The Blending Lab, used with the cask ledger (optional, in beta).">
+<meta name="description" content="The Blending Lab (optional, in beta) links the nose and palate notes a blender keeps every day to the cask’s record. The notes are in development. It also compares trial blends, prints instructions for the warehouse, and counts and finds bottles in the sample store.">
 <link rel="canonical" href="https://particle-design.co.jp/caskbarrel/en/lab/">
 <link rel="alternate" hreflang="ja" href="https://particle-design.co.jp/caskbarrel/lab/">
 <link rel="alternate" hreflang="en" href="https://particle-design.co.jp/caskbarrel/en/lab/">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:title" content="Blending Lab (optional) | CASK / BARREL (beta)">
-<meta property="og:description" content="From the QR code on a bottle to the cask’s background and the previous tasting. From comparing trial blends to the instruction for the warehouse. The Blending Lab, used with the cask ledger (optional, in beta).">
+<meta property="og:description" content="The Blending Lab (optional, in beta) links the nose and palate notes a blender keeps every day to the cask’s record. The notes are in development. It also compares trial blends, prints instructions for the warehouse, and counts and finds bottles in the sample store.">
 <meta property="og:url" content="https://particle-design.co.jp/caskbarrel/en/lab/">
 <meta property="og:image" content="https://particle-design.co.jp/caskbarrel/assets/og/og-en.png">
 <meta property="og:image:width" content="1200">
@@ -100,27 +100,44 @@
     <div class="shell sub-grid">
       <div>
         <p class="kicker fx">Blending Lab (optional)</p>
-        <h1 class="d2" id="page-title"><span class="ib">From the bottle</span> <span class="ib">to its cask’s record.</span> <span class="badge">Optional</span></h1>
-        <p class="lead fx w2">An option used with the cask ledger. From the QR code on a sample bottle, or its number, the cask’s background and the previous tasting record line up. We keep improving it with the views of blenders.</p>
+        <h1 class="d2" id="page-title"><span class="ib">Your daily notes,</span> <span class="ib">next to the cask’s record.</span> <span class="badge">Optional</span></h1>
+        <p class="lead fx w2">An option used with the cask ledger. At its heart are the nose and palate notes a blender keeps every day. Open a sample bottle from its QR code or number, and the cask’s record is attached to the note. The notes are still in development. Once they take shape, we will show them to blenders and keep refining them with their views.</p>
         <div class="actions fx w5">
           <a class="btn" href="https://particle-design.co.jp/en/contact.html?topic=caskbarrel" data-goal="CTA Hearing Segment">Talk to us</a>
         </div>
       </div>
       <div class="fx w7">
-        <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../../assets/screens/s13-lab-today-m-en.webp" width="1200" height="1225"><img src="../../assets/screens/s13-lab-today-1920-en.webp" srcset="../../assets/screens/s13-lab-today-960-en.webp 960w, ../../assets/screens/s13-lab-today-1920-en.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="911" alt="Entry screen of the Blending Lab, with open sets, bottles not yet assessed and trial blends (screen translated into English, fictional data)" fetchpriority="high" decoding="async"></picture></div><figcaption data-copy="screen-note-en">Screens are translated into English for this page. The product itself is currently in Japanese. All data is fictional (company names are marked “(Demo)”). Screens as of November 2026.</figcaption></figure>
+        <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../../assets/screens/s13-lab-today-m-en.webp" width="1200" height="1225"><img src="../../assets/screens/s13-lab-today-1920-en.webp" srcset="../../assets/screens/s13-lab-today-960-en.webp 960w, ../../assets/screens/s13-lab-today-1920-en.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="911" alt="Entry screen of the Blending Lab, with open sets, bottles not yet assessed and trial blends (screen translated into English, fictional data)" fetchpriority="high" decoding="async"></picture></div><figcaption>The current entry screen of the lab, before the notes are added. Screens are translated into English for this page. The product itself is currently in Japanese. All data is fictional (company names are marked “(Demo)”). Screens as of November 2026.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ground" id="note" aria-labelledby="note-title">
+    <div class="shell">
+      <p class="label">Blending notes</p>
+      <h2 class="d2" id="note-title" data-reveal><span class="ib">All you write is nose, palate</span> <span class="ib">and the reason for the decision.</span></h2>
+      <p class="lede w1" data-reveal>Open a sample bottle from its QR code or number, and the cask’s record is attached to the note: the fill date and age, how strength and volume have changed, where it has been kept, events such as topping up, and earlier notes on the same cask. What the blender enters is the nose, the palate, the decision and the reason for it.</p>
+      <div class="points" data-reveal>
+        <p class="note"><span class="badge dev">In development</span><span>It runs in our development environment and passes its tests. It is not yet in our test environment or in production, and it has not yet been checked on real devices. Once it is in the test environment, we will take screenshots with fictional data and put them here.</span></p>
+        <ul class="plain mt">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-device"/></svg><span><b>Tap to choose, type the numbers.</b> Entries are made by hand. Set items are chosen from a list or ticked. Numbers are typed on a number keypad, with no need to type the units. The note template and its wording can be changed for each distillery. On a phone, the notes are added to the Android handheld app, for writing up one bottle on the spot. On a PC, the portal in the browser is for looking at many at once and comparing them side by side.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span><b>Voice, when you want it.</b> In the phone app, we are also making it possible to write by voice. Speech is turned into text on the device itself, so it is not sent to any outside service for that, and there is no charge each time it is used. What you say appears as suggestions for each field, and nothing goes into a field until you tap it. Voice is not used on a PC. In-house testing of voice has not started yet.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg><span><b>The cask’s history fills out as you use it.</b> Right after you start, the note gets little more than the fill date and, if your cask list has it, the last measured value. That is because, at the start, just the cask list is brought in. The history fills out as records build up in CASK / BARREL, or if past records are brought in.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span><b>The reason carries into the next blend and the handover.</b> The note keeps why the blender decided as they did. That helps when planning the next blend, and when someone new takes over. The facts you can tell about a bottled product can also be drawn accurately from the record.</span></li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section class="sec" id="flow" aria-labelledby="flow-title">
     <div class="shell">
-      <p class="label">Linked</p>
-      <h2 class="d2" id="flow-title" data-reveal><span class="ib">What you judged by, and why,</span> <span class="ib">next to the cask’s record.</span></h2>
-      <p class="lede w1" data-reveal>The decision is the blender’s. CASK / BARREL does not suggest blends or make predictions.</p>
+      <p class="label">Scenes within the notes</p>
+      <h2 class="d2" id="flow-title" data-reveal><span class="ib">The current lab screens</span> <span class="ib">become scenes for the notes.</span></h2>
+      <p class="lede w1" data-reveal>Daily checks and cask selection, trial blends, the instruction for the warehouse, the sample store. The current lab screens stay, as scenes within the notes. The decision is the blender’s. CASK / BARREL does not suggest blends or make predictions.</p>
       <ol class="thread" data-thread data-copy="lab-steps-en">
         <li><b>Bottle</b><span>Open it by QR code or number</span></li>
-        <li><b>The cask’s background</b><span>Cask type, time since filling</span></li>
-        <li><b>The previous tasting</b><span>How it was sorted, and the note left</span></li>
+        <li><b>The cask’s record</b><span>Fill date, measured values, earlier notes</span></li>
+        <li><b>Notes</b><span>Nose, palate, the decision and why (in development)</span></li>
         <li><b>Trial blends</b><span>Change one thing at a time, side by side</span></li>
         <li><b>Instruction for the warehouse</b><span>Volume per cask, and any shortfall</span></li>
       </ol>
@@ -161,6 +178,8 @@
       <div class="faq">
         <details><summary>Does AI decide blends or predict maturation?</summary><p class="answer" data-copy="faq-ai-en">No. The decision is the blender’s.</p></details>
         <details><summary>Can we use the lab on its own?</summary><p class="answer">It is an option used with the cask ledger. To trace from a bottle to the cask’s record, the cask ledger is needed.</p></details>
+        <details><summary>When can we use the notes?</summary><p class="answer">They are in development. They have passed their tests in our development environment; checks in our test environment and on real devices are still to come. We will let you know when they can be used, once that is decided.</p></details>
+        <details><summary>Is a cask’s record from before it arrived, such as what it held, attached too?</summary><p class="answer">Not at present. One idea we are considering: where the cooperage, or the distillery that used the cask before, also uses CASK / BARREL, the record would follow the cask by its tag. Even then, the previous owner’s notes and blends would not be passed on.</p></details>
         <details><summary>Can we count sample bottles now?</summary><p class="answer">It is working in our test environment, and you can use it from the start of your rollout. Whether the RFID tags read on your own bottles is confirmed during the on-site read check.</p></details>
       </div>
     </div>
