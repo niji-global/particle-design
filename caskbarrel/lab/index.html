@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <title>ブレンディング・ラボ（オプション）｜CASK / BARREL（ベータ版）</title>
-<meta name="description" content="瓶の QR から、その樽の素性と前回の試飲へ。試作の比較から倉庫への指示書まで。樽の台帳と一緒に使うブレンディング・ラボ（オプション、ベータ版）。">
+<meta name="description" content="ブレンダーの方が毎日つける香りと味のノートを、その樽の記録とつなぐブレンディング・ラボ（オプション、ベータ版）。ノートの機能は開発中です。試作の比較、倉庫への指示書、試料庫の小瓶を数える・探す機能も。">
 <link rel="canonical" href="https://particle-design.co.jp/caskbarrel/lab/">
 <link rel="alternate" hreflang="ja" href="https://particle-design.co.jp/caskbarrel/lab/">
 <link rel="alternate" hreflang="en" href="https://particle-design.co.jp/caskbarrel/en/lab/">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="ブレンディング・ラボ（オプション）｜CASK / BARREL（ベータ版）">
-<meta property="og:description" content="瓶の QR から、その樽の素性と前回の試飲へ。試作の比較から倉庫への指示書まで。樽の台帳と一緒に使うブレンディング・ラボ（オプション、ベータ版）。">
+<meta property="og:description" content="ブレンダーの方が毎日つける香りと味のノートを、その樽の記録とつなぐブレンディング・ラボ（オプション、ベータ版）。ノートの機能は開発中です。試作の比較、倉庫への指示書、試料庫の小瓶を数える・探す機能も。">
 <meta property="og:url" content="https://particle-design.co.jp/caskbarrel/lab/">
 <meta property="og:image" content="https://particle-design.co.jp/caskbarrel/assets/og/og-ja.png">
 <meta property="og:image:width" content="1200">
@@ -100,27 +100,44 @@
     <div class="shell sub-grid">
       <div>
         <p class="kicker fx">ブレンディング・ラボ（オプション）</p>
-        <h1 class="d2" id="page-title"><span class="ib">瓶から、</span><span class="ib">その樽の記録へ。</span> <span class="badge">オプション</span></h1>
-        <p class="lead fx w2">樽の台帳と一緒に使うオプションです。瓶の QR か番号から、その樽の素性と前回の試飲の記録が並びます。ブレンダーの方の意見を伺いながら、さらに改善していきます。</p>
+        <h1 class="d2" id="page-title"><span class="ib">毎日のノートを、</span><span class="ib">樽の記録の横に。</span> <span class="badge">オプション</span></h1>
+        <p class="lead fx w2">樽の台帳と一緒に使うオプションです。中心になるのは、ブレンダーの方が毎日つける香りと味のノートで、瓶の QR か番号から、その樽の記録がノートに付きます。ノートの機能は開発中で、形になったところでブレンダーの方にお見せし、意見を伺いながら直していきます。</p>
         <div class="actions fx w5">
           <a class="btn" href="https://particle-design.co.jp/contact.html?topic=caskbarrel" data-goal="CTA Hearing Segment">ヒアリングを申し込む</a>
         </div>
       </div>
       <div class="fx w7">
-        <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../assets/screens/s13-lab-today-m.webp" width="1200" height="1225"><img src="../assets/screens/s13-lab-today-1920.webp" srcset="../assets/screens/s13-lab-today-960.webp 960w, ../assets/screens/s13-lab-today-1920.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="911" alt="ブレンディング・ラボの入り口の画面。開いているセット、まだ評価していない瓶、試作が並んでいる" fetchpriority="high" decoding="async"></picture></div><figcaption data-copy="screen-note">画面はすべて架空のデータです（会社名に「（デモ）」が付きます）。2026年11月時点の画面です。</figcaption></figure>
+        <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../assets/screens/s13-lab-today-m.webp" width="1200" height="1225"><img src="../assets/screens/s13-lab-today-1920.webp" srcset="../assets/screens/s13-lab-today-960.webp 960w, ../assets/screens/s13-lab-today-1920.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="911" alt="ブレンディング・ラボの入り口の画面。開いているセット、まだ評価していない瓶、試作が並んでいる" fetchpriority="high" decoding="async"></picture></div><figcaption>ノートの機能を足す前の、いまのラボの入口の画面です。画面はすべて架空のデータです（会社名に「（デモ）」が付きます）。2026年11月時点の画面です。</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ground" id="note" aria-labelledby="note-title">
+    <div class="shell">
+      <p class="label">ブレンディングノート</p>
+      <h2 class="d2" id="note-title" data-reveal><span class="ib">書くのは、</span><span class="ib">香りと味と、</span><span class="ib">判断の理由だけ。</span></h2>
+      <p class="lede w1" data-reveal>瓶の QR か番号から開くと、その樽の記録がノートに付きます。詰めた日と年数、度数と量の移り変わり、置き場所、補酒などの出来事、同じ樽の前のノート。ブレンダーの方が入れるのは、香り・味・判断とその理由だけです。</p>
+      <div class="points" data-reveal>
+        <p class="note"><span class="badge dev">開発中</span><span>開発の環境では動いていて、試験も通っています。試験の環境と本番にはまだ入れておらず、実際の端末での確かめもこれからです。画面は、試験の環境に入れたあとに架空のデータで撮って、ここに載せます。</span></p>
+        <ul class="plain mt">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-device"/></svg><span><b>押して選び、数字を打つ。</b>入れ方の基本は、人の手です。決まった項目は一覧から押して選ぶか、チェックを入れるだけ。数字は数字のキーボードで打ち、単位は打たなくてかまいません。ノートのひな形と言葉は、蒸溜所ごとに変えられます。スマホは Android の現場アプリにノートの機能を足して、その場の1本を書くのに使います。PC はブラウザの管理ポータルで、まとめて見たり、並べて比べたりします。</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span><b>声は、使いたいときだけ。</b>スマホのアプリでは、声でも書けるようにしています。声は端末の中で文字にするので、そのために外部のサービスへ送ることはなく、使うたびの費用もかかりません。話した文は欄の候補として並び、押したときだけ入ります。PC では声を使いません。声の機能は、社内での試験もこれからです。</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg><span><b>樽のいままでは、使うほど厚くなる。</b>導入した直後にノートに付くのは、詰めた日と、樽の一覧にあれば最後に測った値くらいです。最初に取り込むのは、樽の一覧だけだからです。CASK / BARREL に記録が溜まるほど、また過去の記録を取り込めば、厚みが出ていきます。</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span><b>理由が、次の配合と引き継ぎに。</b>ノートには、ブレンダーの方がなぜそう判断したかが残ります。次の配合を考えるときにも、人が替わるときの引き継ぎにも生きます。製品のボトルについて語れる事実も、記録から正確に出せます。</span></li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section class="sec" id="flow" aria-labelledby="flow-title">
     <div class="shell">
-      <p class="label">つながる</p>
-      <h2 class="d2" id="flow-title" data-reveal><span class="ib">判断の材料と理由を、</span><span class="ib">樽の記録の横に。</span></h2>
-      <p class="lede w1" data-reveal>判断するのはブレンダーの方です。CASK / BARREL は配合の提案も予測もしません。</p>
+      <p class="label">ノートの中の場面</p>
+      <h2 class="d2" id="flow-title" data-reveal><span class="ib">いまのラボの画面は、</span><span class="ib">ノートを書く場面に。</span></h2>
+      <p class="lede w1" data-reveal>毎日の確認と樽選び、試作、倉庫への指示書、試料庫の管理。いまのラボの画面は、ノートの中の場面として使います。判断するのはブレンダーの方です。CASK / BARREL は配合の提案も予測もしません。</p>
       <ol class="thread" data-thread data-copy="lab-steps">
         <li><b>瓶</b><span>QR か番号で開く</span></li>
-        <li><b>樽の素性</b><span>樽の種類、詰めてからの年月</span></li>
-        <li><b>前回の試飲</b><span>そのときの仕分けと一言</span></li>
+        <li><b>樽の記録</b><span><span class="ib">詰めた日、</span><span class="ib">測った値、</span><span class="ib">前のノート</span></span></li>
+        <li><b>ノート</b><span><span class="ib">香り・味・</span><span class="ib">判断と理由</span><span class="ib">（開発中）</span></span></li>
         <li><b>試作</b><span>1か所ずつ変えて並べる</span></li>
         <li><b>倉庫への指示書</b><span>樽ごとの量と、足りない量</span></li>
       </ol>
@@ -161,6 +178,8 @@
       <div class="faq">
         <details><summary>AI が配合を決めたり、熟成を予測したりしますか</summary><p class="answer" data-copy="faq-ai">しません。判断するのはブレンダーの方です。</p></details>
         <details><summary>ラボだけで使えますか</summary><p class="answer">樽の台帳と一緒に使うオプションです。瓶から樽の記録へたどるために、樽の台帳が要ります。</p></details>
+        <details><summary>ノートはいつから使えますか</summary><p class="answer">いま開発中です。開発の環境で試験を通ったところで、試験の環境での確かめと、実際の端末での確かめはこれからです。お使いいただける時期は、決まりしだいお知らせします。</p></details>
+        <details><summary>樽が来る前の記録（前の中身など）も付きますか</summary><p class="answer">いまはありません。樽屋や、前にその樽を使った蒸溜所も CASK / BARREL を使っている場合に、樽の印をたどって記録を付ける構想があります。そのときも、前の持ち主のノートや配合は渡さない考えです。</p></details>
         <details><summary>小瓶を数える機能は使えますか</summary><p class="answer">試験の環境で動作を確かめています。導入のときからお使いいただけます。瓶での読み取りは、簡易検証で確かめます。</p></details>
       </div>
     </div>
