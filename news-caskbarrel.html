@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>樽に貼ったタグを、棚ごとに読む。ウイスキー蒸溜所とワイナリーのための樽の管理サービス「CASK / BARREL」ベータ版を公開、アーリーアダプターを募集 ｜ News ｜ Particle design株式会社</title>
+<meta name="description" content="タグが読めるかどうかは樽の置き方で変わるため、導入の前にお客様の貯蔵庫で確かめます。樽1本ごとの置き場所・中身・測った値を、現場と事務所で1つの台帳に">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://particle-design.co.jp/news-caskbarrel.html">
+<link rel="alternate" hreflang="ja" href="https://particle-design.co.jp/news-caskbarrel.html">
+<link rel="alternate" hreflang="en" href="https://particle-design.co.jp/en/news-caskbarrel.html">
+<link rel="alternate" hreflang="x-default" href="https://particle-design.co.jp/en/news-caskbarrel.html">
+<script src="/lang.js?v=1e536e42"></script>
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Particle design株式会社">
+<meta property="og:title" content="樽に貼ったタグを、棚ごとに読む。ウイスキー蒸溜所とワイナリーのための樽の管理サービス「CASK / BARREL」ベータ版を公開、アーリーアダプターを募集">
+<meta property="og:description" content="タグが読めるかどうかは樽の置き方で変わるため、導入の前にお客様の貯蔵庫で確かめます。樽1本ごとの置き場所・中身・測った値を、現場と事務所で1つの台帳に">
+<meta property="og:url" content="https://particle-design.co.jp/news-caskbarrel.html">
+<meta property="og:image" content="https://particle-design.co.jp/caskbarrel/assets/og/og-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CASK / BARREL。積み重ねる時間と記録は、未来の価値をつくる。管理ポータルのホームの画面（架空のデータ）">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261125">
+<style>
+  /* News article — quiet document layout on the same design system */
+  .legal-wrap { max-width: 48rem; margin-inline: auto; padding-block: clamp(7rem, 12vh, 10rem) clamp(4rem, 9vh, 7rem); }
+  .legal-back {
+    position: fixed; top: clamp(1.2rem, 3vw, 2rem); left: var(--gutter); z-index: 50;
+    display: inline-flex; align-items: center; gap: .6em;
+    font-size: .82rem; letter-spacing: .04em; color: var(--ink-soft);
+    background: rgba(255,255,255,.72); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: .6em 1.1em; cursor: pointer; text-decoration: none;
+    transition: color .3s ease, border-color .3s ease, background .3s ease;
+  }
+  .legal-back:hover { color: var(--ink); border-color: var(--line-mid); background: rgba(255,255,255,.95); }
+  .legal-back .arrow { transition: transform .3s ease; }
+  .legal-back:hover .arrow { transform: translateX(-4px); }
+  @media (max-width:767px){ .legal-back { position: absolute; } }
+
+  .article-head { margin-bottom: clamp(2.6rem, 5vw, 4rem); border-bottom: 1px solid var(--line); padding-bottom: clamp(1.8rem, 3vw, 2.4rem); }
+  .article-meta { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.4rem; }
+  .article-meta .news-date { font-size: .8125rem; letter-spacing: .04em; color: var(--muted); }
+  .article-meta .news-cat {
+    font-size: .75rem; letter-spacing: .04em; color: var(--ink-soft);
+    border: 1px solid var(--line-mid); border-radius: 999px; padding: .15rem .7rem;
+  }
+  .article-head h1 {
+    font-family: var(--serif); font-weight: 300;
+    font-size: clamp(1.45rem, 3vw, 2.1rem); line-height: 1.55; letter-spacing: -0.01em; margin: 0; color: var(--ink);
+    word-break: auto-phrase; text-wrap: balance;
+  }
+  .article-lead { margin: 1.4rem 0 0; font-size: clamp(.95rem, 1.1vw, 1.05rem); line-height: 1.95; color: var(--ink-soft); }
+
+  /* Article body */
+  .article-body p { margin: 0 0 1.4rem; font-size: clamp(.92rem, 1.05vw, 1rem); line-height: 2.05; color: var(--ink-soft); }
+  .article-body h2 {
+    font-family: var(--serif); font-weight: 400; color: var(--ink);
+    font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.6; margin: clamp(2.6rem, 5vw, 3.6rem) 0 1.2rem;
+  }
+  .article-body h3 { font-weight: 500; color: var(--ink); font-size: clamp(1rem, 1.3vw, 1.1rem); line-height: 1.7; margin: 2rem 0 .8rem; }
+  .article-list { margin: 0 0 1.4rem; padding-left: 1.3em; }
+  .article-list li { font-size: clamp(.92rem, 1.05vw, 1rem); line-height: 1.95; color: var(--ink-soft); margin-bottom: .5rem; }
+  .article-table { overflow-x: auto; margin: 0 0 1.6rem; }
+  .article-table table { width: 100%; border-collapse: collapse; font-size: clamp(.86rem, 1vw, .94rem); line-height: 1.8; }
+  .article-table th, .article-table td { text-align: left; vertical-align: top; padding: .8rem .9rem; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+  .article-table thead th { color: var(--muted); font-weight: 500; font-size: .8rem; letter-spacing: .04em; }
+  .article-table tbody th { color: var(--ink); font-weight: 500; white-space: nowrap; }
+  @media (max-width: 520px) {
+    .article-table thead { display: none; }
+    .article-table tr, .article-table tbody th, .article-table td { display: block; }
+    .article-table tbody th { white-space: normal; border-bottom: 0; padding: .9rem 0 .2rem; }
+    .article-table td { padding: 0 0 .9rem; }
+  }
+  .nw { white-space: nowrap; }
+  .article-figure { margin: 0 0 clamp(2rem, 4vw, 2.8rem); }
+  .article-figure img {
+    display: block; width: 100%; height: auto;
+    border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .article-figure figcaption { margin-top: .8rem; font-size: .8rem; line-height: 1.7; letter-spacing: .02em; color: var(--muted); }
+  .article-body .article-note { font-size: .82rem; line-height: 1.85; color: var(--muted); }
+  .article-link { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-mid); overflow-wrap: anywhere; }
+  .article-link:hover { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<a class="legal-back" id="backBtn" href="news.html"><span class="arrow">←</span>ニュース一覧へ</a>
+<nav class="lang legal-lang" aria-label="言語"><b lang="ja" aria-current="true">日本語</b><span aria-hidden="true">/</span><a href="/en/news-caskbarrel.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
+
+<main>
+  <article class="shell legal-wrap">
+    <div class="article-head">
+      <div class="article-meta">
+        <time class="news-date" datetime="2026-12-15">2026.12.15</time>
+        <span class="news-cat">プレスリリース</span>
+      </div>
+      <h1>樽に貼ったタグを、棚ごとに読む。ウイスキー蒸溜所とワイナリーのための樽の管理サービス「<span class="nw">CASK / BARREL</span>」ベータ版を公開、アーリーアダプターを募集</h1>
+      <p class="article-lead">タグが読めるかどうかは樽の置き方で変わるため、導入の前にお客様の貯蔵庫で確かめます。樽1本ごとの置き場所・中身・測った値を、現場と事務所で1つの台帳に</p>
+    </div>
+
+    <div class="article-body">
+      <p>Particle design株式会社（本社：東京都港区、代表取締役：輪島智仁）は、ウイスキー蒸溜所とワイナリーのための樽の管理サービス「CASK / BARREL」のベータ版を2026年11月25日に公開し、最初にお使いいただく蒸溜所・ワイナリー（アーリーアダプター）を募集しています。先着5社は、タグと機器をご購入いただいたうえで、利用開始から3か月、サービス利用料が無償です。</p>
+
+      <p>CASK / BARREL は、樽1本ごとの置き場所・中身・測った値を、貯蔵庫で使う現場アプリと事務所の管理ポータルで1つの台帳にし、ブレンダーの試飲と試作の記録までつなげるサービスです。樽に貼った RFID タグを、RFIDリーダーでまとめて読み取ります。導入は、お客様の貯蔵庫でタグが読めることを簡易検証で確かめてから、当社の準備が整いしだい、順にご案内します。</p>
+
+      <p><a class="article-link" href="https://particle-design.co.jp/caskbarrel/">サービスサイト</a>では、製品の画面と、募集の進め方をご覧いただけます。</p>
+
+      <figure class="article-figure">
+        <img src="news-caskbarrel-img/kv-ja.webp" width="1280" height="853" alt="ウイスキーの貯蔵庫の写真に、CASK / BARREL の名前とキャッチコピー、管理ポータルと現場アプリの画面を重ねた画像" loading="lazy" decoding="async">
+        <figcaption>CASK / BARREL（ベータ版）。管理ポータルの貯蔵庫の3Dの画面と、現場アプリのホームの画面。※写真はイメージです（生成AIで作成）。画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h2>積み重ねる時間と記録は、未来の価値をつくる。</h2>
+
+      <p>CASK / BARREL のキャッチコピーです。ここでいう「未来の価値」は、樽の値段のことではありません。詰めた日、移した先、測った値、ブレンダーが試飲のたびに残した一言。そうして積み重ねた記録そのものが、蒸溜所とワイナリーの財産になる、という意味を込めています。</p>
+
+      <h2>開発の背景：樽の前で、手が止まるとき</h2>
+
+      <figure class="article-figure">
+        <img src="news-caskbarrel-img/photo-dunnage-clipboard.webp" width="1280" height="640" alt="貯蔵庫で、樽の前に立って紙に書き留める人の後ろ姿（生成AIで作成したイメージ）" loading="lazy" decoding="async">
+        <figcaption>樽の前で書き留めていた記録を、樽1本ごとに1つの台帳へ。※写真はイメージです（生成AIで作成）</figcaption>
+      </figure>
+
+      <p>樽は、詰めてから開けるまでに何年もかかります。そのあいだに置き場所が変わり、担当も替わります。CASK / BARREL は、たとえば次のような場面のために作りました。</p>
+
+      <ul class="article-list">
+        <li>何年も動かしていない樽の置き場所が、担当の人の記憶と表計算の一覧にしかない。</li>
+        <li>棚卸しの日、樽の番号を目で見て紙に書き、事務所に戻って台帳と突き合わせる。</li>
+        <li>試飲のノートと樽の台帳が別々にあり、なぜその樽を選んだのかを、人が替わるとたどれなくなる。</li>
+      </ul>
+
+      <p>移す・数える・測る・試飲する、いつもの作業のついでに記録が残ります。</p>
+
+      <h2>できること</h2>
+
+      <h3>棚の前を歩いて、まとめて数える</h3>
+
+      <p>RFIDリーダーを持って通路を歩くと、樽に貼ったタグをまとめて読みます。読めた数がその場で増え、読めていない樽だけが一覧に残ります。</p>
+
+      <h3>探している樽に近づくほど、音が速くなる</h3>
+
+      <p>探したい樽を選んで RFIDリーダーを向けて歩くと、近づくほど画面の数字が上がり、音が速くなります。</p>
+
+      <h3>測った値は、樽の前で一度だけ入れる</h3>
+
+      <p>液量や度数は、樽の前で現場アプリから入れます。測り方と日時と一緒に管理ポータルに届くので、事務所で打ち直す必要はありません。</p>
+
+      <figure class="article-figure">
+        <img src="news-caskbarrel-img/app-ja.webp" width="1280" height="853" alt="現場アプリの、棚卸し・樽を探す・樽の記録の3つの画面（架空のデータ）" loading="lazy" decoding="async">
+        <figcaption>現場アプリ。左から、棚卸し、樽を探す、樽の記録の画面。Android 端末を取り付けた RFIDリーダーで使います。※画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h3>置き場所を、棚の段まで</h3>
+
+      <p>置き場所は、棚の段と位置まで台帳に記録します。貯蔵庫を立体（3D）で見渡せて、棚卸しで読めた樽は色が変わります。樽の移動はまとめて記録でき、間違えたら元に戻せます。</p>
+
+      <figure class="article-figure">
+        <img src="caskbarrel/assets/screens/s07-places-3d-1920.webp" srcset="caskbarrel/assets/screens/s07-places-3d-960.webp 960w, caskbarrel/assets/screens/s07-places-3d-1920.webp 1920w" sizes="(max-width: 52rem) 100vw, 48rem" width="1920" height="1004" alt="管理ポータルの、貯蔵庫を立体で見渡す画面（架空のデータ）" loading="lazy" decoding="async">
+        <figcaption>管理ポータルで、貯蔵庫を棚の段まで立体で見渡す画面。※画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h3>消さずに直し、理由を残す</h3>
+
+      <p>記録は、直すときも消しません。訂正も取り消しも、理由と一緒に履歴に残ります。棚卸しで見つからなかった樽には理由を付け、責任者が承認します。</p>
+
+      <figure class="article-figure">
+        <img src="caskbarrel/assets/screens/s04-cask-history-1920.webp" srcset="caskbarrel/assets/screens/s04-cask-history-960.webp 960w, caskbarrel/assets/screens/s04-cask-history-1920.webp 1920w" sizes="(max-width: 52rem) 100vw, 48rem" width="1920" height="1224" alt="樽1本の履歴の画面（架空のデータ）" loading="lazy" decoding="async">
+        <figcaption>詰めた日、測った値、採取が、樽1本ごとに並びます。訂正と取り消しも履歴に残ります。※画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h3>現場から書き込めるのは、承認した機器だけ</h3>
+
+      <p>管理ポータルには、全員が2段階認証でログインします。現場から台帳に書き込めるのは、管理者が承認した端末と RFIDリーダーだけです。データは会社ごとに分けて保存します。</p>
+
+      <h2>読めるかどうかは、貯蔵庫ごとに確かめます</h2>
+
+      <p>タグの読みやすさは、樽の置き方や積み方で変わります。そこで、タグと機器をご購入いただく前に、お客様の貯蔵庫で簡易検証を行い、読めると分かった範囲から始めます。読みにくい棚は、タグの QR や樽の番号と、置き場所の記録で管理します。簡易検証は有償です。</p>
+
+      <figure class="article-figure">
+        <img src="caskbarrel/assets/screens/s10-read-check-grid-1788.webp" srcset="caskbarrel/assets/screens/s10-read-check-grid-960.webp 960w, caskbarrel/assets/screens/s10-read-check-grid-1788.webp 1788w" sizes="(max-width: 52rem) 100vw, 48rem" width="1788" height="945" alt="読み取りの検証の画面。棚と位置ごとに、読めた・読めない・未計測の印が並んでいる（架空のデータ）" loading="lazy" decoding="async">
+        <figcaption>簡易検証で使う画面。棚と位置ごとに、読めた・読めないを示します。同じ範囲を何度か読み、回ごとに比べます。※画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h2>蒸溜所、ワイナリー、ブレンダーのラボで</h2>
+
+      <h3>ウイスキー蒸溜所</h3>
+
+      <p>1棟、1区画から始められます。区画ごとに棚卸しの計画を作り、読み取り、差異の理由、責任者の承認までを1つの流れで進められます。いまお使いの生産管理や在庫のしくみ、法定の帳簿を置き換えるものではなく、現場の棚卸しと置き場所の照合から足していけます。</p>
+
+      <h3>ワイナリー</h3>
+
+      <p>どの樽にどのロットが入り、いつ、どのロットから何リットル補酒（トッピング）したかを、樽ごとに残します。補酒は、置き場所やロットで樽を絞り込んで、まとめて記録できます。記録を始めてからは、何回目の充填か、前の回にどのロットを入れていたかも見返せます。醸造の進め方はワイナリーごとに違うので、お話を伺って合わせます。</p>
+
+      <figure class="article-figure">
+        <img src="news-caskbarrel-img/photo-wine-cellar.webp" width="1280" height="640" alt="石造りの地下のセラーに、ワインの樽が2段に並ぶ（生成AIで作成したイメージ）" loading="lazy" decoding="async">
+        <figcaption>ワイナリーでは、樽ごとにロットと補酒の記録を残します。※写真はイメージです（生成AIで作成）</figcaption>
+      </figure>
+
+      <figure class="article-figure">
+        <img src="caskbarrel/assets/screens/s05-winery-detail-1920.webp" srcset="caskbarrel/assets/screens/s05-winery-detail-960.webp 960w, caskbarrel/assets/screens/s05-winery-detail-1920.webp 1920w" sizes="(max-width: 52rem) 100vw, 48rem" width="1920" height="726" alt="ワイナリーの樽の「現在の中身」の画面（架空のデータ）" loading="lazy" decoding="async">
+        <figcaption>ワイナリーの樽の「現在の中身」。何回目の充填か、液体のロット、樽の使用歴、測った度数が並びます。※画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h3>ブレンディング・ラボ（オプション）</h3>
+
+      <p>樽の台帳と一緒に使うオプションです。試料の瓶の QR か番号から開くと、その樽の素性と、前回の試飲の記録が並びます。試作は、前の試作をコピーして変え、並べて比べられます。作る量を入れると、樽ごとの量と足りない量を出して、倉庫への指示書を印刷できます。毎日のブレンディングノート（開発中）では、ブレンダーの方が香りと味のノートをつけるとき、瓶の QR か番号から、その樽の記録を付けられます。</p>
+
+      <p>判断するのはブレンダーの方です。CASK / BARREL は、配合の提案も熟成の予測もしません。試料庫の瓶を棚の段ごとに数える機能と、1本を探す機能は、試験の環境で動作を確かめています。導入のときからお使いいただけます。瓶での読み取りは、簡易検証で確かめます。</p>
+
+      <figure class="article-figure">
+        <img src="news-caskbarrel-img/photo-blending-lab.webp" width="1280" height="640" alt="作業台に、色の濃さの違う琥珀色の試料の瓶と、テイスティンググラスが並ぶ（生成AIで作成したイメージ）" loading="lazy" decoding="async">
+        <figcaption>ブレンダーのラボでは、試料の瓶の QR か番号から、その樽の記録をたどります。※写真はイメージです（生成AIで作成）</figcaption>
+      </figure>
+
+      <figure class="article-figure">
+        <img src="caskbarrel/assets/screens/s14-lab-trials-1920.webp" srcset="caskbarrel/assets/screens/s14-lab-trials-960.webp 960w, caskbarrel/assets/screens/s14-lab-trials-1920.webp 1920w" sizes="(max-width: 52rem) 100vw, 48rem" width="1920" height="897" alt="ブレンディング・ラボの、試作を並べて比べる画面（架空のデータ）" loading="lazy" decoding="async">
+        <figcaption>ブレンディング・ラボ（オプション）。前の試作と並べると、変えた所に増減の印が付きます。※画面はイメージです（架空のデータ）</figcaption>
+      </figure>
+
+      <h2>導入をご検討の蒸溜所・ワイナリーの方へ</h2>
+
+      <p>ベータ版を最初にお使いいただく、日本国内のウイスキー蒸溜所とワイナリー（アーリーアダプター）を募集しています。海外の蒸溜所・ワイナリーの方は、ご相談ください。</p>
+
+      <figure class="article-figure">
+        <img src="news-caskbarrel-img/steps-ja.webp" width="1280" height="853" alt="ヒアリング、簡易検証、設計、ご購入、導入、無償期間（先着5社。タグと機器のご購入が前提）の6つの段階の図" loading="lazy" decoding="async">
+        <figcaption>ヒアリングから、お使いいただくまでの6つの段階。</figcaption>
+      </figure>
+
+      <p>進め方は、ヒアリング（オンライン）、お客様の貯蔵庫での簡易検証（有償）、タグの枚数と機器の台数の設計、タグと機器のご購入、導入の順です。お申し込みの順に1社ずつ進め、導入の時期は簡易検証のあとでご相談します。</p>
+
+      <p>先着5社は、タグと機器をご購入いただいたうえで、利用開始から3か月、サービス利用料が無償です。枠は簡易検証のお申し込みの順に確保し、簡易検証のあと、ご購入に進まれない場合は、次の方に枠をお回しします。5社に達したらサービスサイトでお知らせします。</p>
+
+      <p>機器の一式は、樽に貼るカスク用 RFID タグ、ラボの瓶に貼る液体対応 RFID タグ、RFIDリーダー、現場アプリを入れる Android 端末です。枚数と台数は、ヒアリングと簡易検証のあとで一緒に決めます。いまご案内している RFIDリーダーは、お使いになる方の名義で無線局の登録が必要です。手順をご案内します。</p>
+
+      <p>費用の主なものは、月々のサービス利用料、導入費、タグと機器、簡易検証です。サービス利用料は、拠点の数、現場アプリの端末の台数、ブレンディング・ラボを使うかどうかで決まり、樽の数では変わりません。先着5社は、利用開始から3か月でおやめになる場合、サービス利用料も導入費もいただきません。続けてお使いになる場合の料金は、<a class="article-link" href="https://particle-design.co.jp/caskbarrel/pricing/">料金のページ</a>のとおりです。タグと機器の費用は別です。簡易検証は有償で、費用は場所と範囲を伺ってからご案内します。</p>
+
+      <p>始められる規模には目安があります。樽の数と、これから増える見込みを伺って、ご相談します。ヒアリングは、すぐに始められます。お申し込みは、下記のお問い合わせフォームから承ります。</p>
+
+      <h2>サービスの概要</h2>
+
+      <p>サービス名：CASK / BARREL<br>
+        対象：ウイスキー蒸溜所、ワイナリー<br>
+        構成：現場アプリ（Android 端末と RFIDリーダーで使います）、管理ポータル（事務所のブラウザで使います）、ブレンディング・ラボ（オプション）<br>
+        いまの状態：ベータ版（2026年11月25日公開）。日本国内のアーリーアダプターを募集しています<br>
+        サービスサイト：<a class="article-link" href="https://particle-design.co.jp/caskbarrel/">particle-design.co.jp/caskbarrel</a><br>
+        英語のサービスサイト：<a class="article-link" href="https://particle-design.co.jp/caskbarrel/en/">particle-design.co.jp/caskbarrel/en</a><br>
+        料金：<a class="article-link" href="https://particle-design.co.jp/caskbarrel/pricing/">particle-design.co.jp/caskbarrel/pricing</a></p>
+
+      <h2>会社概要</h2>
+
+      <p>会社名：Particle design株式会社<br>
+        所在地：東京都港区<br>
+        代表者：代表取締役 輪島智仁<br>
+        設立：2025年8月<br>
+        事業内容：新規事業開発支援、ビジネスアーキテクチャ設計／ストラテジックPMO、プロジェクトマネジメント支援／業務フロー設計、データ利活用支援／ITシステム・プロダクトの要件定義および実装支援／自社サービス「CASK / BARREL」の開発・提供<br>
+        URL：<a class="article-link" href="https://particle-design.co.jp/">particle-design.co.jp</a></p>
+
+      <h2>お問い合わせ</h2>
+
+      <p><a class="article-link" href="https://particle-design.co.jp/contact.html?topic=caskbarrel">Particle design株式会社 お問い合わせフォーム</a><br>
+        相談テーマは「CASK / BARREL（アーリーアダプター・ヒアリング）」をお選びください。選べない場合は、お問い合わせ内容に「CASK / BARREL」とお書き添えください。</p>
+
+      <p class="article-note">※画面はイメージです。架空のデータで、画面の会社名には「（デモ）」が付きます。2026年11月時点の画面です。<br>
+        ※蒸溜所・ワイナリー・ラボの写真は、生成AIで作成したイメージです。実在の施設ではありません。<br>
+        ※記載の内容は発表日時点のものです。ベータ版は、開発を進めながら最初のお客様にお使いいただく段階の版で、画面や機能は変わることがあります。</p>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>
