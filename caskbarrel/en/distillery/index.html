@@ -24,26 +24,16 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CASK / BARREL. Time and records, laid down for what comes next. Part of the 3D view of a warehouse (fictional data)">
-<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/site.css?v=abd2a6fe">
+<link rel="icon" href="../../assets/brand/cask-barrel-mark-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/brand/cask-barrel-mark-180.png">
+<link rel="stylesheet" href="../../assets/site.css?v=3ba13327">
 <link rel="stylesheet" href="../../assets/fonts/plex-sans-jp.css"><!-- 書体: IBM Plex Sans JP 3.0.0 の分割 woff2（400・600）。許諾は assets/fonts/OFL.txt -->
 <script src="../../assets/site.js?v=787ee188"></script>
 </head>
 <body>
 
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
-  <defs>
-    <radialGradient id="cbMarkBg" cx="80" cy="18" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2A4468"/><stop offset=".5" stop-color="#15263D"/><stop offset="1" stop-color="#0B1626"/></radialGradient>
-    <linearGradient id="cbMarkCask" x1="36" y1="33" x2="72" y2="75" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8BC76"/><stop offset=".55" stop-color="#C88A3A"/><stop offset="1" stop-color="#9C6620"/></linearGradient>
-  </defs>
-  <symbol id="cb-mark" viewBox="20 14 74 74">
-    <rect x="20" y="14" width="74" height="74" rx="17" fill="url(#cbMarkBg)"/>
-    <path d="M41,33 Q54,29.5 67,33 Q74.5,54 67,75 Q54,78.5 41,75 Q33.5,54 41,33 Z" fill="url(#cbMarkCask)"/>
-    <path d="M49,31.6 Q46.6,54 49,76.4 M59,31.6 Q61.4,54 59,76.4" fill="none" stroke="#8A5A1E" stroke-opacity=".4" stroke-width="1.1" stroke-linecap="round"/>
-    <path d="M37.8,41 Q54,44.6 70.2,41 M37.8,67 Q54,70.6 70.2,67" fill="none" stroke="#15263D" stroke-width="2.8" stroke-linecap="round"/>
-    <path d="M74,27 Q81,31 82.5,39" fill="none" stroke="#F4E3C3" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M77.5,21.5 Q87.5,27 89.5,38.5" fill="none" stroke="#F4E3C3" stroke-opacity=".6" stroke-width="2.2" stroke-linecap="round"/>
-  </symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><path d="M12,3.75 A8.25,8.25 0 1 1 11.99,3.75 Z M12,10.9 V16.4 M12,7.7 L12,7.75"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5,12 H18.5 M13.5,7 L18.5,12 L13.5,17"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12,5 V18.5 M7,13.5 L12,18.5 L17,13.5"/></symbol>
@@ -64,7 +54,7 @@
 <header class="site-header">
   <div class="shell">
     <a class="brand" href="../" aria-label="CASK / BARREL home">
-      <svg aria-hidden="true"><use href="#cb-mark"/></svg>
+      <img class="mark" src="../../assets/brand/cask-barrel-mark.svg" alt="" width="44" height="44">
       <span class="wordmark">CASK / BARREL</span>
     </a>
     <span class="badge">Beta</span>
@@ -121,7 +111,7 @@
         <li><b>Identify</b><span>A tag on each cask tells you which cask it is</span></li>
         <li><b>Stocktake</b><span>Walk the aisle and read the tags in bulk</span></li>
         <li><b>Check the rest</b><span>Casks not read are checked by the QR code on the tag or the cask number</span></li>
-        <li><b>Measure and record</b><span>People measure volume and strength, and record them in the handheld app</span></li>
+        <li><b>Measure and record</b><span>People measure volume and strength, and record them in the Field App</span></li>
       </ol>
       <article class="scene" data-reveal>
         <div class="scene-text">
@@ -129,21 +119,21 @@
           <p>Walk the aisle with the RFID reader and it picks up the tags on the casks as you go. The count of casks read rises as you walk, and the casks not yet read stay on the list.</p>
           <p class="note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span data-copy="rfid-note-en">How far and how reliably tags read depends on the tag and on how the casks are&nbsp;stored.</span></p>
         </div>
-        <figure class="shot shot-device"><div class="frame"><img src="../../assets/screens/s17-stocktake-720-en.webp" srcset="../../assets/screens/s17-stocktake-360-en.webp 360w, ../../assets/screens/s17-stocktake-720-en.webp 720w" sizes="232px" width="720" height="972" alt="Stocktake screen in the handheld app, with the number of casks read inside a ring gauge (screen translated into English, fictional data)" loading="lazy" decoding="async"></div><figcaption>The count of casks read rises as you walk.</figcaption></figure>
+        <figure class="shot shot-device"><div class="frame"><img src="../../assets/screens/s17-stocktake-720-en.webp" srcset="../../assets/screens/s17-stocktake-360-en.webp 360w, ../../assets/screens/s17-stocktake-720-en.webp 720w" sizes="232px" width="720" height="972" alt="Stocktake screen in the Field App, with the number of casks read inside a ring gauge (screen translated into English, fictional data)" loading="lazy" decoding="async"></div><figcaption>The count of casks read rises as you walk.</figcaption></figure>
       </article>
       <article class="scene" data-reveal>
         <div class="scene-text">
           <h3>Find a cask by getting closer</h3>
           <p>For a cask that was not read, or any cask you want to find, pick it by number or from the list and walk with the RFID reader pointed ahead. The closer you get, the higher the reading on screen and the faster the beep. Where tags are hard to read, casks are checked with the QR code on the tag or the cask number, together with the location record.</p>
         </div>
-        <figure class="shot shot-device near"><div class="frame"><img src="../../assets/screens/s18-find-near-en.webp" width="720" height="700" alt="Find screen on the handheld app. Rings close in as you get nearer to the cask (screen translated into English, fictional data)" loading="lazy" decoding="async"></div><figcaption>The closer you get, the higher the reading and the faster the beep.</figcaption></figure>
+        <figure class="shot shot-device near"><div class="frame"><img src="../../assets/screens/s18-find-near-en.webp" width="720" height="700" alt="Find screen on the Field App. Rings close in as you get nearer to the cask (screen translated into English, fictional data)" loading="lazy" decoding="async"></div><figcaption>The closer you get, the higher the reading and the faster the beep.</figcaption></figure>
       </article>
       <article class="scene" data-reveal>
         <div class="scene-text">
           <h3>Enter a measurement once, at the cask</h3>
-          <p>Volume and strength are measured by people and entered in the handheld app, right at the cask. RFID tells casks apart; it does not measure what is inside. The values reach the screen in the office with the method and the time.</p>
+          <p>Volume and strength are measured by people and entered in the Field App, right at the cask. RFID tells casks apart; it does not measure what is inside. The values reach the screen in the office with the method and the time.</p>
         </div>
-        <figure class="shot shot-device"><div class="frame"><img src="../../assets/screens/s20-cask-720-en.webp" srcset="../../assets/screens/s20-cask-360-en.webp 360w, ../../assets/screens/s20-cask-720-en.webp 720w" sizes="232px" width="720" height="1295" alt="Cask screen in the handheld app, showing the volume and what it is based on, with a record button below (screen translated into English, fictional data)" loading="lazy" decoding="async"></div><figcaption>Opened from the QR code on a cask label. Record on the spot, at the cask.</figcaption></figure>
+        <figure class="shot shot-device"><div class="frame"><img src="../../assets/screens/s20-cask-720-en.webp" srcset="../../assets/screens/s20-cask-360-en.webp 360w, ../../assets/screens/s20-cask-720-en.webp 720w" sizes="232px" width="720" height="1295" alt="Cask screen in the Field App, showing the volume and what it is based on, with a record button below (screen translated into English, fictional data)" loading="lazy" decoding="async"></div><figcaption>Opened from the QR code on a cask label. Record on the spot, at the cask.</figcaption></figure>
       </article>
       <article class="scene" data-reveal>
         <div class="scene-text">
@@ -163,14 +153,14 @@
       <article class="scene" data-reveal>
         <div class="scene-text">
           <h3>Set up a stocktake for each section</h3>
-          <p>In the office portal, choose the section to count and the device to read with, and set up a stocktake. With a stocktake for each section, the work can be shared between people.</p>
+          <p>In the Management Portal, choose the section to count and the device to read with, and set up a stocktake. With a stocktake for each section, the work can be shared between people.</p>
         </div>
         <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../../assets/screens/s08-stocktake-plan-m-en.webp" width="695" height="775"><img src="../../assets/screens/s08-stocktake-plan-1920-en.webp" srcset="../../assets/screens/s08-stocktake-plan-960-en.webp 960w, ../../assets/screens/s08-stocktake-plan-1920-en.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="911" alt="Stocktake screen, with stocktakes listed on the left and the result of the selected one on the right (screen translated into English, fictional data)" loading="lazy" decoding="async"></picture></div><figcaption>Stocktakes are listed in order of date.</figcaption></figure>
       </article>
       <article class="scene" data-reveal>
         <div class="scene-text">
           <h3>A reason for each cask not found</h3>
-          <p>A cask that was not found, or was in a different place, is given a reason on the device in the warehouse or in the office portal. The person responsible signs it off in the office portal. Corrections and cancellations stay in the history, each with its reason.</p>
+          <p>A cask that was not found, or was in a different place, is given a reason on the device in the warehouse or in the Management Portal. The person responsible signs it off in the Management Portal. Corrections and cancellations stay in the history, each with its reason.</p>
         </div>
         <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../../assets/screens/s09-stocktake-reasons-m-en.webp" width="1200" height="624"><img src="../../assets/screens/s09-stocktake-reasons-1920-en.webp" srcset="../../assets/screens/s09-stocktake-reasons-960-en.webp 960w, ../../assets/screens/s09-stocktake-reasons-1920-en.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="1142" alt="Stocktake discrepancies and reasons, with a reason given for a cask that was not found (screen translated into English, fictional data)" loading="lazy" decoding="async"></picture></div><figcaption>A cask not found is given a reason and signed off by the person responsible.</figcaption></figure>
       </article>
@@ -184,7 +174,7 @@
       <article class="scene" data-reveal>
         <div class="scene-text">
           <h3>To write from the warehouse, a device must be approved</h3>
-          <p>New devices and RFID readers can be used once an administrator has checked them. You sign in to the office portal with two-step verification.</p>
+          <p>New devices and RFID readers can be used once an administrator has checked them. You sign in to the Management Portal with two-step verification.</p>
         </div>
         <figure class="shot shot-web"><div class="frame"><picture><source media="(max-width:599px)" srcset="../../assets/screens/s12-device-approval-m-en.webp" width="1200" height="449"><img src="../../assets/screens/s12-device-approval-1500-en.webp" srcset="../../assets/screens/s12-device-approval-960-en.webp 960w, ../../assets/screens/s12-device-approval-1500-en.webp 1500w" sizes="(max-width:899px) 92vw, 620px" width="1500" height="674" alt="Device approval screen, with a field for the device name and a button to approve the device (screen translated into English, fictional data)" loading="lazy" decoding="async"></picture></div><figcaption>A new device can be used once an administrator has checked it.</figcaption></figure>
       </article>
@@ -251,7 +241,7 @@
 <footer class="site-footer">
   <div class="shell">
     <div class="foot-top">
-      <p class="foot-brand"><svg aria-hidden="true"><use href="#cb-mark"/></svg><span>CASK / BARREL is a service of Particle design Inc.</span></p>
+      <p class="foot-brand"><img src="../../assets/brand/cask-barrel-mark.svg" alt="" width="36" height="36" loading="lazy"><span><span class="foot-name">CASK / BARREL</span> is a service of Particle design Inc.</span></p>
       <nav class="foot-links" aria-label="Company and policies">
         <a href="https://particle-design.co.jp/en/">Particle design Inc.</a>
         <a href="https://particle-design.co.jp/en/products/">All products</a>

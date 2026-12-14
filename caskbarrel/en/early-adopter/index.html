@@ -24,26 +24,16 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CASK / BARREL. Time and records, laid down for what comes next. Part of the 3D view of a warehouse (fictional data)">
-<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/site.css?v=abd2a6fe">
+<link rel="icon" href="../../assets/brand/cask-barrel-mark-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/brand/cask-barrel-mark-180.png">
+<link rel="stylesheet" href="../../assets/site.css?v=3ba13327">
 <link rel="stylesheet" href="../../assets/fonts/plex-sans-jp.css"><!-- 書体: IBM Plex Sans JP 3.0.0 の分割 woff2（400・600）。許諾は assets/fonts/OFL.txt -->
 <script src="../../assets/site.js?v=787ee188"></script>
 </head>
 <body>
 
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
-  <defs>
-    <radialGradient id="cbMarkBg" cx="80" cy="18" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2A4468"/><stop offset=".5" stop-color="#15263D"/><stop offset="1" stop-color="#0B1626"/></radialGradient>
-    <linearGradient id="cbMarkCask" x1="36" y1="33" x2="72" y2="75" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8BC76"/><stop offset=".55" stop-color="#C88A3A"/><stop offset="1" stop-color="#9C6620"/></linearGradient>
-  </defs>
-  <symbol id="cb-mark" viewBox="20 14 74 74">
-    <rect x="20" y="14" width="74" height="74" rx="17" fill="url(#cbMarkBg)"/>
-    <path d="M41,33 Q54,29.5 67,33 Q74.5,54 67,75 Q54,78.5 41,75 Q33.5,54 41,33 Z" fill="url(#cbMarkCask)"/>
-    <path d="M49,31.6 Q46.6,54 49,76.4 M59,31.6 Q61.4,54 59,76.4" fill="none" stroke="#8A5A1E" stroke-opacity=".4" stroke-width="1.1" stroke-linecap="round"/>
-    <path d="M37.8,41 Q54,44.6 70.2,41 M37.8,67 Q54,70.6 70.2,67" fill="none" stroke="#15263D" stroke-width="2.8" stroke-linecap="round"/>
-    <path d="M74,27 Q81,31 82.5,39" fill="none" stroke="#F4E3C3" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M77.5,21.5 Q87.5,27 89.5,38.5" fill="none" stroke="#F4E3C3" stroke-opacity=".6" stroke-width="2.2" stroke-linecap="round"/>
-  </symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><path d="M12,3.75 A8.25,8.25 0 1 1 11.99,3.75 Z M12,10.9 V16.4 M12,7.7 L12,7.75"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5,12 H18.5 M13.5,7 L18.5,12 L13.5,17"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12,5 V18.5 M7,13.5 L12,18.5 L17,13.5"/></symbol>
@@ -64,7 +54,7 @@
 <header class="site-header">
   <div class="shell">
     <a class="brand" href="../" aria-label="CASK / BARREL home">
-      <svg aria-hidden="true"><use href="#cb-mark"/></svg>
+      <img class="mark" src="../../assets/brand/cask-barrel-mark.svg" alt="" width="44" height="44">
       <span class="wordmark">CASK / BARREL</span>
     </a>
     <span class="badge">Beta</span>
@@ -134,8 +124,8 @@
       <p class="label">In the beta</p>
       <h2 class="d2" id="beta-title" data-reveal><span class="ib">What the beta does today,</span> <span class="ib">and how the rollout works.</span></h2>
       <dl class="kit" data-reveal>
-        <div><dt>In the beta today</dt><dd>In the handheld app: linking tags to casks, stocktakes, finding a cask by getting closer, and recording volume and strength at the cask. In the office portal: each cask’s history, plan and 3D views of the warehouse, reasons and sign-off for stocktake discrepancies, and device approval. For wineries, lots, topping up, transfers and barrel status are handled&nbsp;too.</dd></div>
-        <div><dt>Checked on site</dt><dd>In the on-site read check, in your own warehouse or cellar, we look at whether tags read by rack, tier and position, how racks that read poorly can be managed with the QR code on the tag or the cask number, and whether the handheld app runs on the Android device you have in mind. <span data-copy="rfid-note-en">How far and how reliably tags read depends on the tag and on how the casks are&nbsp;stored.</span></dd></div>
+        <div><dt>In the beta today</dt><dd>In the Field App: linking tags to casks, stocktakes, finding a cask by getting closer, and recording volume and strength at the cask. In the Management Portal: each cask’s history, plan and 3D views of the warehouse, reasons and sign-off for stocktake discrepancies, and device approval. For wineries, lots, topping up, transfers and barrel status are handled&nbsp;too.</dd></div>
+        <div><dt>Checked on site</dt><dd>In the on-site read check, in your own warehouse or cellar, we look at whether tags read by rack, tier and position, how racks that read poorly can be managed with the QR code on the tag or the cask number, and whether the Field App runs on the Android device you have in mind. <span data-copy="rfid-note-en">How far and how reliably tags read depends on the tag and on how the casks are&nbsp;stored.</span></dd></div>
         <div><dt>Lab bottles</dt><dd>RFID tags for liquid-filled bottles are available now. <span data-copy="vials-dev-en">Counting the bottles in the sample store in bulk, shelf by shelf, and finding a single bottle are working in our test environment, and you can use them from the start of your rollout. Whether the RFID tags read on your own bottles is confirmed during the on-site read check.</span></dd></div>
         <div><dt>Steps and costs</dt><dd>After the conversation comes the on-site read check. <span data-copy="trial-fee-en">The read check is charged, and we quote it once we know the place and the area.</span> Once we know the tags can be read, we decide quantities together and you buy the tags and hardware (RFID reader and Android device). <span data-copy="fee-waiver-en">Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware.</span></dd></div>
         <div><dt>Your current ledger</dt><dd>For now, it is for checking each cask’s records against your existing ledger. For your statutory records, please continue to use the ledger you use now.</dd></div>
@@ -174,7 +164,7 @@
       <h2 class="d2" id="kit-title" data-reveal><span class="ib">An RFID reader,</span> <span class="ib">an Android device</span> <span class="ib">and tags.</span></h2>
       <dl class="kit" data-reveal>
         <div><dt>RFID reader</dt><dd>Pull the trigger and it reads the tags on the casks in bulk. It also reads the QR code on the face of each tag. In Japan, the RFID reader we currently offer needs a radio station registration in the user’s name. We will guide you through the steps.</dd></div>
-        <div><dt>Android device</dt><dd>Mounted on the RFID reader, running the handheld app. We will tell you which models we have confirmed.</dd></div>
+        <div><dt>Android device</dt><dd>Mounted on the RFID reader, running the Field App. We will tell you which models we have confirmed.</dd></div>
         <div><dt>RFID tag for casks</dt><dd>One goes on each cask. Read the QR code on its face to link it to the cask.</dd></div>
         <div><dt>RFID tag for liquid-filled bottles</dt><dd>A small tag made for liquids, for the bottles in the lab. The tags are available now. They are used with the features for counting and finding bottles.</dd></div>
       </dl>
@@ -201,10 +191,10 @@
       <h2 class="d2" id="faq-title">Questions from early adopters</h2>
       <div class="faq">
         <details><summary>When can we start?</summary><p class="answer" data-copy="faq-when-en">Conversations can start straight away. The on-site read check is scheduled after the conversation. Rollouts follow in turn as our preparations are completed.</p></details>
-        <details><summary>What hardware do we need?</summary><p class="answer" data-copy="faq-kit-en">RFID tags for the casks, an RFID reader, and an Android device for the handheld app. For the bottles in the lab, RFID tags for liquid-filled bottles are used. Quantities are decided together after the conversation and the read check.</p></details>
+        <details><summary>What hardware do we need?</summary><p class="answer" data-copy="faq-kit-en">RFID tags for the casks, an RFID reader, and an Android device for the Field App. For the bottles in the lab, RFID tags for liquid-filled bottles are used. Quantities are decided together after the conversation and the read check.</p></details>
         <details><summary>Does it work with any Android device?</summary><p class="answer">No. We will tell you which models we have confirmed. If you have a model in mind, we test the actual device during the read check.</p></details>
         <details><summary>Is a radio registration needed?</summary><p class="answer">In Japan, the RFID reader we currently offer needs a radio station registration in the user’s name. We will guide you through the steps.</p></details>
-        <details><summary>How much does it cost?</summary><p class="answer" data-copy="faq-cost-en">The service fee depends on the number of sites, the number of devices running the handheld app, and whether you use the blending lab, not on the number of casks. It is set out on the <a href="../pricing/">pricing page</a>. Tags, hardware and the read check are quoted separately. <span data-copy="fee-waiver-en">Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware.</span></p></details>
+        <details><summary>How much does it cost?</summary><p class="answer" data-copy="faq-cost-en">The service fee depends on the number of facilities, the number of devices running the Field App, and whether you use the blending lab, not on the number of casks. It is set out on the <a href="../pricing/">pricing page</a>. Tags, hardware and the read check are quoted separately. <span data-copy="fee-waiver-en">Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware.</span></p></details>
         <details><summary>Can we stop after three months?</summary><p class="answer">Yes. In that case there is no service fee and no setup fee. Tags, hardware and the read check are paid for separately.</p></details>
         <details><summary>What if all five places are taken?</summary><p class="answer">From the sixth customer on, CASK / BARREL is available at the fees on the <a href="../pricing/">pricing page</a>, without the three fee-free months. Rollouts follow in order of application.</p></details>
         <details><summary>Can we try it before we buy?</summary><p class="answer">Before you buy, the on-site read check shows whether the tags can be read in your own warehouse or cellar. Tags and hardware are decided once we know they can be read. <span data-copy="trial-fee-en">The read check is charged, and we quote it once we know the place and the area.</span></p></details>
@@ -229,7 +219,7 @@
 <footer class="site-footer">
   <div class="shell">
     <div class="foot-top">
-      <p class="foot-brand"><svg aria-hidden="true"><use href="#cb-mark"/></svg><span>CASK / BARREL is a service of Particle design Inc.</span></p>
+      <p class="foot-brand"><img src="../../assets/brand/cask-barrel-mark.svg" alt="" width="36" height="36" loading="lazy"><span><span class="foot-name">CASK / BARREL</span> is a service of Particle design Inc.</span></p>
       <nav class="foot-links" aria-label="Company and policies">
         <a href="https://particle-design.co.jp/en/">Particle design Inc.</a>
         <a href="https://particle-design.co.jp/en/products/">All products</a>

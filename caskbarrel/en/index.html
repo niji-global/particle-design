@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <title>CASK / BARREL | Cask management for distilleries and wineries (beta)</title>
-<meta name="description" content="One ledger for every cask: location, contents and measurements, shared by the handheld app in the warehouse and the portal in the office. Cask management for whisky distilleries and wineries, in beta. Inviting early adopters.">
+<meta name="description" content="One ledger for every cask: location, contents and measurements, shared by the Field App in the warehouse and the Management Portal in the office. Cask management for whisky distilleries and wineries, in beta. Inviting early adopters.">
 <link rel="canonical" href="https://particle-design.co.jp/caskbarrel/en/">
 <link rel="alternate" hreflang="ja" href="https://particle-design.co.jp/caskbarrel/">
 <link rel="alternate" hreflang="en" href="https://particle-design.co.jp/caskbarrel/en/">
@@ -18,32 +18,22 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:title" content="CASK / BARREL | Cask management for distilleries and wineries (beta)">
-<meta property="og:description" content="One ledger for every cask: location, contents and measurements, shared by the handheld app in the warehouse and the portal in the office. Cask management for whisky distilleries and wineries, in beta. Inviting early adopters.">
+<meta property="og:description" content="One ledger for every cask: location, contents and measurements, shared by the Field App in the warehouse and the Management Portal in the office. Cask management for whisky distilleries and wineries, in beta. Inviting early adopters.">
 <meta property="og:url" content="https://particle-design.co.jp/caskbarrel/en/">
 <meta property="og:image" content="https://particle-design.co.jp/caskbarrel/assets/og/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CASK / BARREL. Time and records, laid down for what comes next. Part of the 3D view of a warehouse (fictional data)">
-<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=abd2a6fe">
+<link rel="icon" href="../assets/brand/cask-barrel-mark-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/brand/cask-barrel-mark-180.png">
+<link rel="stylesheet" href="../assets/site.css?v=3ba13327">
 <link rel="stylesheet" href="../assets/fonts/plex-sans-jp.css"><!-- 書体: IBM Plex Sans JP 3.0.0 の分割 woff2（400・600）。許諾は assets/fonts/OFL.txt -->
 <script src="../assets/site.js?v=787ee188"></script>
 </head>
 <body>
 
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
-  <defs>
-    <radialGradient id="cbMarkBg" cx="80" cy="18" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2A4468"/><stop offset=".5" stop-color="#15263D"/><stop offset="1" stop-color="#0B1626"/></radialGradient>
-    <linearGradient id="cbMarkCask" x1="36" y1="33" x2="72" y2="75" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8BC76"/><stop offset=".55" stop-color="#C88A3A"/><stop offset="1" stop-color="#9C6620"/></linearGradient>
-  </defs>
-  <symbol id="cb-mark" viewBox="20 14 74 74">
-    <rect x="20" y="14" width="74" height="74" rx="17" fill="url(#cbMarkBg)"/>
-    <path d="M41,33 Q54,29.5 67,33 Q74.5,54 67,75 Q54,78.5 41,75 Q33.5,54 41,33 Z" fill="url(#cbMarkCask)"/>
-    <path d="M49,31.6 Q46.6,54 49,76.4 M59,31.6 Q61.4,54 59,76.4" fill="none" stroke="#8A5A1E" stroke-opacity=".4" stroke-width="1.1" stroke-linecap="round"/>
-    <path d="M37.8,41 Q54,44.6 70.2,41 M37.8,67 Q54,70.6 70.2,67" fill="none" stroke="#15263D" stroke-width="2.8" stroke-linecap="round"/>
-    <path d="M74,27 Q81,31 82.5,39" fill="none" stroke="#F4E3C3" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M77.5,21.5 Q87.5,27 89.5,38.5" fill="none" stroke="#F4E3C3" stroke-opacity=".6" stroke-width="2.2" stroke-linecap="round"/>
-  </symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><path d="M12,3.75 A8.25,8.25 0 1 1 11.99,3.75 Z M12,10.9 V16.4 M12,7.7 L12,7.75"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5,12 H18.5 M13.5,7 L18.5,12 L13.5,17"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12,5 V18.5 M7,13.5 L12,18.5 L17,13.5"/></symbol>
@@ -63,7 +53,7 @@
 <header class="site-header">
   <div class="shell">
     <a class="brand" href="./" aria-label="CASK / BARREL home" aria-current="page">
-      <svg aria-hidden="true"><use href="#cb-mark"/></svg>
+      <img class="mark" src="../assets/brand/cask-barrel-mark.svg" alt="" width="44" height="44">
       <span class="wordmark">CASK / BARREL</span>
     </a>
     <span class="badge">Beta</span>
@@ -115,7 +105,7 @@
       <a class="announce fx" href="#early"><span>Now in beta. Five early-adopter places are&nbsp;open.</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <p class="kicker fx w1">Cask management for whisky distilleries and wineries</p>
       <h1 class="d1" id="hero-title"><span class="ln"><span>Time and records,</span></span> <span class="ln"><span>laid down for what comes next.</span></span></h1>
-      <p class="lead fx w5"><span class="sen" data-copy="about-en">CASK / BARREL, from Particle&nbsp;design&nbsp;Inc., is a cask management service that lets whisky distilleries and wineries check each cask’s location, stocktake results, and measured volume and strength in the warehouse or cellar.</span> <span class="sen" data-copy="hero-lead-en">One ledger for every cask: where it is, what is in it and what was measured, shared by the handheld app in the warehouse and the portal in the office, and linked to the blender’s tasting and trial-blend records.</span></p>
+      <p class="lead fx w5"><span class="sen" data-copy="about-en">CASK / BARREL, from Particle&nbsp;design&nbsp;Inc., is a cask management service that lets whisky distilleries and wineries check each cask’s location, stocktake results, and measured volume and strength in the warehouse or cellar.</span> <span class="sen" data-copy="hero-lead-en">One ledger for every cask: where it is, what is in it and what was measured, shared by the Field App in the warehouse and the Management Portal in the office, and linked to the blender’s tasting and trial-blend records.</span></p>
       <div class="actions fx w7">
         <a class="btn" href="https://particle-design.co.jp/en/contact.html?topic=caskbarrel" data-goal="CTA Hearing Hero">Talk to us</a>
         <a class="btn ghost" href="#lose">See what it does<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
@@ -136,10 +126,10 @@
     <figure class="hero-shot shell shot fx w12">
       <div class="hero-stack">
         <div class="shot-web"><div class="frame">
-          <picture><source media="(max-width:599px)" srcset="../assets/screens/s01-home-distillery-m-en.webp" width="1200" height="943"><img src="../assets/screens/s01-home-distillery-1920-en.webp" srcset="../assets/screens/s01-home-distillery-960-en.webp 960w, ../assets/screens/s01-home-distillery-1920-en.webp 1920w" sizes="(max-width:1000px) 92vw, 920px" width="1920" height="1225" alt="Home screen of the office portal, with the number of casks and the spread of their ages (screen translated into English, fictional data)" fetchpriority="high" decoding="async"></picture>
+          <picture><source media="(max-width:599px)" srcset="../assets/screens/s01-home-distillery-m-en.webp" width="1200" height="943"><img src="../assets/screens/s01-home-distillery-1920-en.webp" srcset="../assets/screens/s01-home-distillery-960-en.webp 960w, ../assets/screens/s01-home-distillery-1920-en.webp 1920w" sizes="(max-width:1000px) 92vw, 920px" width="1920" height="1225" alt="Home screen of the Management Portal, with the number of casks and the spread of their ages (screen translated into English, fictional data)" fetchpriority="high" decoding="async"></picture>
         </div></div>
         <div class="shot-device"><div class="frame">
-          <img src="../assets/screens/s17-stocktake-720-en.webp" srcset="../assets/screens/s17-stocktake-360-en.webp 360w, ../assets/screens/s17-stocktake-720-en.webp 720w" sizes="(max-width:599px) 112px, 240px" width="720" height="972" alt="Stocktake screen in the handheld app, with the number of casks read inside a ring gauge (screen translated into English, fictional data)" decoding="async">
+          <img src="../assets/screens/s17-stocktake-720-en.webp" srcset="../assets/screens/s17-stocktake-360-en.webp 360w, ../assets/screens/s17-stocktake-720-en.webp 720w" sizes="(max-width:599px) 112px, 240px" width="720" height="972" alt="Stocktake screen in the Field App, with the number of casks read inside a ring gauge (screen translated into English, fictional data)" decoding="async">
         </div></div>
       </div>
       <figcaption data-copy="screen-note-en">Screens are translated into English for this page. The product itself is currently in Japanese. All data is fictional (company names are marked “(Demo)”). Screens as of November 2026.</figcaption>
@@ -151,7 +141,7 @@
     <div class="shell">
       <p class="d3" data-reveal>Time builds up in the cask.</p>
       <p class="d3 w2" data-reveal>The record builds up<br> as you move, count, measure and taste.</p>
-      <p class="small w5" data-reveal>You record at the moments you already move, count, measure or taste. In the warehouse you use the handheld app on an Android device with an RFID reader. In the office you use the web portal.</p>
+      <p class="small w5" data-reveal>You record at the moments you already move, count, measure or taste. In the warehouse you use the Field App on an Android device with an RFID reader. In the office you use the Management Portal.</p>
     </div>
   </section>
 
@@ -259,16 +249,16 @@
       <h2 class="label" id="real-title">Screens</h2>
       <div class="real-grid">
         <figure class="shot shot-device" data-reveal>
-          <div class="frame"><img src="../assets/screens/s17-stocktake-720-en.webp" srcset="../assets/screens/s17-stocktake-360-en.webp 360w, ../assets/screens/s17-stocktake-720-en.webp 720w" sizes="212px" width="720" height="972" alt="Stocktake screen in the handheld app, with the number of casks read inside a ring gauge (screen translated into English, fictional data)" loading="lazy" decoding="async"></div>
-          <figcaption>A stocktake in the handheld app.</figcaption>
+          <div class="frame"><img src="../assets/screens/s17-stocktake-720-en.webp" srcset="../assets/screens/s17-stocktake-360-en.webp 360w, ../assets/screens/s17-stocktake-720-en.webp 720w" sizes="212px" width="720" height="972" alt="Stocktake screen in the Field App, with the number of casks read inside a ring gauge (screen translated into English, fictional data)" loading="lazy" decoding="async"></div>
+          <figcaption>A stocktake in the Field App.</figcaption>
         </figure>
         <figure class="shot shot-device w1" data-reveal>
-          <div class="frame"><img src="../assets/screens/s18-find-720-en.webp" srcset="../assets/screens/s18-find-360-en.webp 360w, ../assets/screens/s18-find-720-en.webp 720w" sizes="212px" width="720" height="1295" alt="Finding a cask in the handheld app, with the number of the cask found and the proximity ring (screen translated into English, fictional data)" loading="lazy" decoding="async"></div>
+          <div class="frame"><img src="../assets/screens/s18-find-720-en.webp" srcset="../assets/screens/s18-find-360-en.webp 360w, ../assets/screens/s18-find-720-en.webp 720w" sizes="212px" width="720" height="1295" alt="Finding a cask in the Field App, with the number of the cask found and the proximity ring (screen translated into English, fictional data)" loading="lazy" decoding="async"></div>
           <figcaption>Finding a cask.</figcaption>
         </figure>
         <figure class="shot shot-web w2" data-reveal>
           <div class="frame"><picture><source media="(max-width:599px)" srcset="../assets/screens/s07-places-3d-aisle-m-en.webp" width="1200" height="612"><img src="../assets/screens/s07-places-3d-aisle-1920-en.webp" srcset="../assets/screens/s07-places-3d-aisle-960-en.webp 960w, ../assets/screens/s07-places-3d-aisle-1920-en.webp 1920w" sizes="(max-width:899px) 92vw, 620px" width="1920" height="1004" alt="Three-dimensional view of the warehouse, with casks tier by tier on the racks on both sides of an aisle (screen translated into English, fictional data)" loading="lazy" decoding="async"></picture></div>
-          <figcaption>The warehouse in 3D, down to rack and tier. Casks read in a stocktake change colour. Casks are moved in bulk in the office portal, and a move can be undone.</figcaption>
+          <figcaption>The warehouse in 3D, down to rack and tier. Casks read in a stocktake change colour. Casks are moved in bulk in the Management Portal, and a move can be undone.</figcaption>
         </figure>
       </div>
     </div>
@@ -283,15 +273,15 @@
           <ol class="dots" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
         </div>
         <div class="st is-on">
-          <div class="st-copy"><h3>Enter a measurement once, at the cask</h3><p>Volume and strength go into the handheld app, right at the cask.</p></div>
+          <div class="st-copy"><h3>Enter a measurement once, at the cask</h3><p>Volume and strength go into the Field App, right at the cask.</p></div>
           <figure class="st-fig shot">
-            <div class="shot-device"><div class="frame"><div class="shot-pos"><img src="../assets/screens/s21-home-720-en.webp" srcset="../assets/screens/s21-home-360-en.webp 360w, ../assets/screens/s21-home-720-en.webp 720w" sizes="(max-width:899px) 60vw, 400px" width="720" height="838" alt="Home screen of the handheld app, with entries for stocktake, finding a cask, linking a tag and recording (screen translated into English, fictional data)" loading="lazy" decoding="async"><span class="chip c-dev"></span></div></div></div>
+            <div class="shot-device"><div class="frame"><div class="shot-pos"><img src="../assets/screens/s21-home-720-en.webp" srcset="../assets/screens/s21-home-360-en.webp 360w, ../assets/screens/s21-home-720-en.webp 720w" sizes="(max-width:899px) 60vw, 400px" width="720" height="838" alt="Home screen of the Field App, with entries for stocktake, finding a cask, linking a tag and recording (screen translated into English, fictional data)" loading="lazy" decoding="async"><span class="chip c-dev"></span></div></div></div>
           </figure>
         </div>
         <div class="st">
           <div class="st-copy"><h3>It reaches the screen in the office as entered</h3><p>It arrives with the method and the time, so there is no need to write it on paper and type it in again.</p></div>
           <figure class="st-fig shot">
-            <div class="shot-web"><div class="frame"><div class="shot-pos"><picture><source media="(max-width:599px)" srcset="../assets/screens/s04-cask-detail-m-en.webp" width="1200" height="658"><img src="../assets/screens/s04-cask-detail-1705-en.webp" srcset="../assets/screens/s04-cask-detail-960-en.webp 960w, ../assets/screens/s04-cask-detail-1705-en.webp 1705w" sizes="(max-width:899px) 92vw, 620px" width="1705" height="800" alt="Cask detail in the office portal, with volume and strength next to when they were measured (screen translated into English, fictional data)" loading="lazy" decoding="async"></picture><span class="chip c-web"></span></div></div></div>
+            <div class="shot-web"><div class="frame"><div class="shot-pos"><picture><source media="(max-width:599px)" srcset="../assets/screens/s04-cask-detail-m-en.webp" width="1200" height="658"><img src="../assets/screens/s04-cask-detail-1705-en.webp" srcset="../assets/screens/s04-cask-detail-960-en.webp 960w, ../assets/screens/s04-cask-detail-1705-en.webp 1705w" sizes="(max-width:899px) 92vw, 620px" width="1705" height="800" alt="Cask detail in the Management Portal, with volume and strength next to when they were measured (screen translated into English, fictional data)" loading="lazy" decoding="async"></picture><span class="chip c-web"></span></div></div></div>
           </figure>
         </div>
         <div class="st">
@@ -380,7 +370,7 @@
       <div class="devices">
         <figure class="shot" data-reveal>
           <div class="photo-box fill"><img src="../assets/photos/p1-reader-device-960-en.webp" srcset="../assets/photos/p1-reader-device-480-en.webp 480w, ../assets/photos/p1-reader-device-960-en.webp 960w" sizes="(max-width:599px) 76vw, 440px" width="960" height="1198" alt="A hand holding an Android device mounted on an RFID reader, in a warehouse" loading="lazy" decoding="async"></div>
-          <figcaption>We photographed an actual RFID reader and Android device, and composited the background and the device’s screen. The screen is the handheld app, translated into English (fictional data). The Android device in the photo is one of the models we have confirmed.</figcaption>
+          <figcaption>We photographed an actual RFID reader and Android device, and composited the background and the device’s screen. The screen is the Field App, translated into English (fictional data). The Android device in the photo is one of the models we have confirmed.</figcaption>
         </figure>
         <div data-reveal class="w1">
           <figure class="shot">
@@ -389,7 +379,7 @@
           </figure>
           <dl class="kit">
             <div><dt>RFID reader</dt><dd>Pull the trigger and it reads the tags on the casks in bulk.</dd></div>
-            <div><dt>Android device</dt><dd>Mounted on the RFID reader, running the handheld app.</dd></div>
+            <div><dt>Android device</dt><dd>Mounted on the RFID reader, running the Field App.</dd></div>
             <div><dt>RFID tag for casks</dt><dd>One per cask. Read the QR code on its face to link it to the cask.</dd></div>
             <div><dt>RFID tag for liquid-filled bottles</dt><dd>A small tag made for liquids, for the bottles in the lab.</dd></div>
           </dl>
@@ -404,7 +394,7 @@
         <p class="label">Protecting the ledger</p>
         <h2 class="d2" id="safety-title"><span class="ib">To write from the warehouse,</span> <span class="ib">a device must be approved.</span></h2>
         <ul class="plain">
-          <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span>Everyone signs in to the office portal with two-step verification.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span>Everyone signs in to the Management Portal with two-step verification.</span></li>
           <li><svg class="icon" aria-hidden="true"><use href="#i-device"/></svg><span>In the warehouse, devices and RFID readers must be approved by an administrator before they can write to the ledger.</span></li>
           <li><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg><span>Each company’s data is stored separately.</span></li>
           <li><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg><span>Records are not erased. Corrections and cancellations are kept, each with its reason.</span></li>
@@ -450,13 +440,13 @@
         <details><summary>What does beta mean?</summary><p class="answer">It is the version that early customers use while development continues. Screens and functions may change.</p></details>
         <details><summary>When can we start?</summary><p class="answer" data-copy="faq-when-en">Conversations can start straight away. The on-site read check is scheduled after the conversation. Rollouts follow in turn as our preparations are completed.</p></details>
         <details><summary>Can every cask be read by RFID?</summary><p class="answer" data-copy="faq-rfid-en">It depends on how the casks are stored. We check this in the on-site read check, before you buy. Racks that read poorly are managed with the QR code on the tag or the cask number, together with the location record.</p></details>
-        <details><summary>What hardware do we need?</summary><p class="answer" data-copy="faq-kit-en">RFID tags for the casks, an RFID reader, and an Android device for the handheld app. For the bottles in the lab, RFID tags for liquid-filled bottles are used. Quantities are decided together after the conversation and the read check.</p></details>
+        <details><summary>What hardware do we need?</summary><p class="answer" data-copy="faq-kit-en">RFID tags for the casks, an RFID reader, and an Android device for the Field App. For the bottles in the lab, RFID tags for liquid-filled bottles are used. Quantities are decided together after the conversation and the read check.</p></details>
         <details><summary>Can we use it alongside our current ledger or production system?</summary><p class="answer" data-copy="faq-system-en">It does not replace them. It starts with stocktakes on site and checking locations. How to bring in the lists you use now, and how to connect, is decided case by case as we go through the items.</p></details>
         <details><summary>Can it serve as our statutory records?</summary><p class="answer" data-copy="faq-ledger-en">No. It is a tool that helps you record and reconcile. Please keep your statutory records as they are.</p></details>
         <details><summary>Does it show how a cask is maturing?</summary><p class="answer" data-copy="faq-aging-en">No. RFID is for telling casks apart and cannot measure maturation. The volume and strength you measure are kept as records.</p></details>
         <details><summary>Does AI decide blends or predict maturation?</summary><p class="answer" data-copy="faq-ai-en">No. The decision is the blender’s.</p></details>
         <details><summary>Can wineries use it?</summary><p class="answer" data-copy="faq-winery-en">It handles barrels and lots, topping up, transfers and barrel status. Winemaking differs from winery to winery, so we talk it through and fit the setup to yours.</p></details>
-        <details><summary>How much does it cost?</summary><p class="answer" data-copy="faq-cost-en">The service fee depends on the number of sites, the number of devices running the handheld app, and whether you use the blending lab, not on the number of casks. It is set out on the <a href="pricing/">pricing page</a>. Tags, hardware and the read check are quoted separately. <span data-copy="fee-waiver-en">Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware.</span></p></details>
+        <details><summary>How much does it cost?</summary><p class="answer" data-copy="faq-cost-en">The service fee depends on the number of facilities, the number of devices running the Field App, and whether you use the blending lab, not on the number of casks. It is set out on the <a href="pricing/">pricing page</a>. Tags, hardware and the read check are quoted separately. <span data-copy="fee-waiver-en">Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware.</span></p></details>
       </div>
     </div>
   </section>
@@ -476,7 +466,7 @@
 <footer class="site-footer">
   <div class="shell">
     <div class="foot-top">
-      <p class="foot-brand"><svg aria-hidden="true"><use href="#cb-mark"/></svg><span>CASK / BARREL is a service of Particle design Inc.</span></p>
+      <p class="foot-brand"><img src="../assets/brand/cask-barrel-mark.svg" alt="" width="36" height="36" loading="lazy"><span><span class="foot-name">CASK / BARREL</span> is a service of Particle design Inc.</span></p>
       <nav class="foot-links" aria-label="Company and policies">
         <a href="https://particle-design.co.jp/en/">Particle design Inc.</a>
         <a href="https://particle-design.co.jp/en/products/">All products</a>
