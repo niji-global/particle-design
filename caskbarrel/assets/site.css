@@ -1,6 +1,7 @@
 /* CASK / BARREL サービスサイト。CSS はこの1ファイルだけ。
    色は製品の案R（portal-tokens.css）と、現場アプリのランチャーの印にある色だけ。新しい色を作らない。
-   作りの決まり: 素の CSS は「動きなしで全部見える」状態。動きは html.m のときだけ（script が、動きを減らす設定でないときに付ける）。 */
+   製品名のロゴ（2026-12-14 決定の案1）だけは、ロゴの決まりの色（白地 #373737・暗い地 #F4F4F5）と書体（Figtree Italic 600）。
+   作りの決まり:素の CSS は「動きなしで全部見える」状態。動きは html.m のときだけ（script が、動きを減らす設定でないときに付ける）。 */
 :root{
   color-scheme:light;
   --ground:#F3F5F8; --surface:#FFFFFF;
@@ -80,9 +81,12 @@ svg{flex:none}
 /* ヘッダー */
 .site-header{position:sticky;top:0;z-index:50;height:var(--hh);background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line);color:var(--navy);transition:background .4s,border-color .4s,color .4s}
 .site-header .shell{display:flex;align-items:center;gap:16px;height:100%}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
-.brand svg{width:34px;height:34px}
-.wordmark{font-weight:600;font-size:15px;letter-spacing:.14em;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
+.brand img{width:44px;height:44px}
+/* 製品名の文字（ロゴ）。書体は同梱の Figtree Italic（google/fonts、SIL OFL 1.1 は fonts/figtree-OFL.txt）。中身は変えていない */
+@font-face{font-family:"Figtree";font-style:italic;font-weight:600;font-display:swap;src:url("fonts/figtree_italic_variable.ttf") format("truetype")}
+.wordmark,.foot-name{font-family:"Figtree",var(--font);font-style:italic;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+.wordmark{font-size:18px;color:#373737}
 .nav{margin-left:auto;display:flex;align-items:center;gap:2px}
 .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 7px;font-size:14px;text-decoration:none;border-radius:8px;white-space:nowrap;opacity:.86;transition:opacity .2s}
 .nav a:hover{opacity:1}
@@ -95,16 +99,17 @@ svg{flex:none}
 .menu-panel .lang{padding:0 12px;margin-bottom:4px;border-bottom:1px solid var(--line)}
 .menu-panel .lang a{min-height:44px;padding:0;background:none}
 @media (max-width:1199px){.nav{display:none}.menu{display:block}.site-header .shell>.lang{margin-left:auto}}
-@media (max-width:599px){.site-header .shell{gap:10px}.brand svg{width:30px;height:30px}.wordmark{font-size:14px;letter-spacing:.1em}.site-header .shell>.lang{display:none}.header-cta{margin-left:auto}}
+@media (max-width:599px){.site-header .shell{gap:10px}.brand img{width:38px;height:38px}.wordmark{font-size:16px}.site-header .shell>.lang{display:none}.header-cta{margin-left:auto}}
 @media (max-width:767px){.site-header .badge,.header-cta .long{display:none}}
 @media (min-width:768px){.header-cta .short{display:none}}
 /* 広い窓では、ヘッダーと上の帯を本文より広く使う（項目の間を詰めない） */
 @media (min-width:1200px){.site-header .shell,.corp-bar .shell{max-width:1440px}.site-header .shell{gap:clamp(16px,calc((100vw - 1120px)/10),32px)}.nav a{padding:0 clamp(7px,calc((100vw - 1060px)/24),16px)}}
-@media (max-width:389px){.site-header .shell{gap:8px}.brand{gap:8px}.wordmark{font-size:13px;letter-spacing:.05em}.header-cta.btn{padding-left:13px;padding-right:13px}}
+@media (max-width:389px){.site-header .shell{gap:8px}.brand{gap:6px}.wordmark{font-size:15px}.header-cta.btn{padding-left:13px;padding-right:13px}}
 @media (max-width:359px){.wordmark{display:none}}
 .m .site-header.over{background:transparent;border-color:transparent;color:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
 /* 最初の画面の中でスクロールしたら、紺の地を付ける（下を通る画面や文と重なって読めなくなるため） */
 .m .site-header.over.solid{background:rgba(11,22,38,.94);border-color:rgba(255,255,255,.14);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}
+.m .site-header.over .wordmark{color:#F4F4F5}
 .m .site-header.over .badge{background:transparent;color:var(--on-soft);border-color:rgba(255,255,255,.4)}
 .m .site-header.over .btn{background:#fff;border-color:#fff;color:var(--navy)}
 
@@ -459,7 +464,8 @@ picture{display:block}
 .site-footer a{color:#fff}
 .foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.12)}
 .foot-brand{display:flex;align-items:center;gap:12px;color:var(--on-soft)}
-.foot-brand svg{width:32px;height:32px}
+.foot-brand img{flex:none;width:36px;height:36px}
+.foot-name{font-size:16px;color:#F4F4F5}
 .foot-links{display:flex;flex-wrap:wrap;gap:0 20px}
 .foot-links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.25em}
 .foot-notes{margin-top:20px;display:grid;gap:6px;max-width:60em}
