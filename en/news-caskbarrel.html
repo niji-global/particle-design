@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CASK / BARREL beta: inviting early adopters | News | Particle design Inc.</title>
+<meta name="description" content="One ledger for where each cask is, what is in it and what was measured. Because tag reading depends on how casks are stored, every rollout begins with a read check in your own warehouse or cellar.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://particle-design.co.jp/en/news-caskbarrel.html">
+<link rel="alternate" hreflang="ja" href="https://particle-design.co.jp/news-caskbarrel.html">
+<link rel="alternate" hreflang="en" href="https://particle-design.co.jp/en/news-caskbarrel.html">
+<link rel="alternate" hreflang="x-default" href="https://particle-design.co.jp/en/news-caskbarrel.html">
+<script src="/lang.js?v=1e536e42"></script>
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Particle design Inc.">
+<meta property="og:title" content="Particle design invites early adopters to the beta of CASK / BARREL, a cask management service for whisky distilleries and wineries">
+<meta property="og:description" content="One ledger for where each cask is, what is in it and what was measured. Because tag reading depends on how casks are stored, every rollout begins with a read check in your own warehouse or cellar.">
+<meta property="og:url" content="https://particle-design.co.jp/en/news-caskbarrel.html">
+<meta property="og:image" content="https://particle-design.co.jp/caskbarrel/assets/og/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CASK / BARREL. Time and records, laid down for what comes next. Part of the 3D view of a warehouse (fictional data)">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261125">
+<style>
+  /* News article — quiet document layout on the same design system */
+  .legal-wrap { max-width: 48rem; margin-inline: auto; padding-block: clamp(7rem, 12vh, 10rem) clamp(4rem, 9vh, 7rem); }
+  .legal-back {
+    position: fixed; top: clamp(1.2rem, 3vw, 2rem); left: var(--gutter); z-index: 50;
+    display: inline-flex; align-items: center; gap: .6em;
+    font-size: .82rem; letter-spacing: .04em; color: var(--ink-soft);
+    background: rgba(255,255,255,.72); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: .6em 1.1em; cursor: pointer; text-decoration: none;
+    transition: color .3s ease, border-color .3s ease, background .3s ease;
+  }
+  .legal-back:hover { color: var(--ink); border-color: var(--line-mid); background: rgba(255,255,255,.95); }
+  .legal-back .arrow { transition: transform .3s ease; }
+  .legal-back:hover .arrow { transform: translateX(-4px); }
+  @media (max-width:767px){ .legal-back { position: absolute; } }
+
+  .article-head { margin-bottom: clamp(2.6rem, 5vw, 4rem); border-bottom: 1px solid var(--line); padding-bottom: clamp(1.8rem, 3vw, 2.4rem); }
+  .article-meta { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.4rem; }
+  .article-meta .news-date { font-size: .8125rem; letter-spacing: .04em; color: var(--muted); }
+  .article-meta .news-cat {
+    font-size: .75rem; letter-spacing: .04em; color: var(--ink-soft);
+    border: 1px solid var(--line-mid); border-radius: 999px; padding: .15rem .7rem;
+  }
+  .article-head h1 {
+    font-family: var(--serif); font-weight: 300;
+    font-size: clamp(1.45rem, 3vw, 2.1rem); line-height: 1.55; letter-spacing: -0.01em; margin: 0; color: var(--ink);
+    word-break: auto-phrase; text-wrap: balance;
+  }
+  .article-lead { margin: 1.4rem 0 0; font-size: clamp(.95rem, 1.1vw, 1.05rem); line-height: 1.95; color: var(--ink-soft); }
+
+  /* Article body */
+  .article-body p { margin: 0 0 1.4rem; font-size: clamp(.92rem, 1.05vw, 1rem); line-height: 2.05; color: var(--ink-soft); }
+  .article-body h2 {
+    font-family: var(--serif); font-weight: 400; color: var(--ink);
+    font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.6; margin: clamp(2.6rem, 5vw, 3.6rem) 0 1.2rem;
+  }
+  .article-body h3 { font-weight: 500; color: var(--ink); font-size: clamp(1rem, 1.3vw, 1.1rem); line-height: 1.7; margin: 2rem 0 .8rem; }
+  .article-list { margin: 0 0 1.4rem; padding-left: 1.3em; }
+  .article-list li { font-size: clamp(.92rem, 1.05vw, 1rem); line-height: 1.95; color: var(--ink-soft); margin-bottom: .5rem; }
+  .article-table { overflow-x: auto; margin: 0 0 1.6rem; }
+  .article-table table { width: 100%; border-collapse: collapse; font-size: clamp(.86rem, 1vw, .94rem); line-height: 1.8; }
+  .article-table th, .article-table td { text-align: left; vertical-align: top; padding: .8rem .9rem; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+  .article-table thead th { color: var(--muted); font-weight: 500; font-size: .8rem; letter-spacing: .04em; }
+  .article-table tbody th { color: var(--ink); font-weight: 500; white-space: nowrap; }
+  @media (max-width: 520px) {
+    .article-table thead { display: none; }
+    .article-table tr, .article-table tbody th, .article-table td { display: block; }
+    .article-table tbody th { white-space: normal; border-bottom: 0; padding: .9rem 0 .2rem; }
+    .article-table td { padding: 0 0 .9rem; }
+  }
+  .nw { white-space: nowrap; }
+  .article-figure { margin: 0 0 clamp(2rem, 4vw, 2.8rem); }
+  .article-figure img {
+    display: block; width: 100%; height: auto;
+    border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .article-figure figcaption { margin-top: .8rem; font-size: .8rem; line-height: 1.7; letter-spacing: .02em; color: var(--muted); }
+  .article-body .article-note { font-size: .82rem; line-height: 1.85; color: var(--muted); }
+  .article-link { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-mid); overflow-wrap: anywhere; }
+  .article-link:hover { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<a class="legal-back" id="backBtn" href="/en/#news"><span class="arrow">←</span>Back</a>
+<nav class="lang legal-lang" aria-label="Language"><a href="/news-caskbarrel.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><span aria-hidden="true">/</span><b lang="en" aria-current="true">English</b></nav>
+
+<main>
+  <article class="shell legal-wrap">
+    <div class="article-head">
+      <div class="article-meta">
+        <time class="news-date" datetime="2026-12-15">15 December 2026</time>
+        <span class="news-cat">Press release</span>
+      </div>
+      <h1>Particle design invites early adopters to the beta of <span class="nw">CASK / BARREL</span>, a cask management service for whisky distilleries and wineries</h1>
+      <p class="article-lead">One ledger for where each cask is, what is in it and what was measured. Because tag reading depends on how casks are stored, every rollout begins with a read check in your own warehouse or cellar.</p>
+    </div>
+
+    <div class="article-body">
+      <p>TOKYO, 15 December 2026 – Particle design Inc. opened the beta of CASK / BARREL, a cask management service for whisky distilleries and wineries, on 25 November 2026, and is inviting early adopters in Japan. Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware. The <a class="article-link" href="https://particle-design.co.jp/caskbarrel/en/">product site</a> has screens and the steps for early adopters.</p>
+
+      <p>CASK / BARREL keeps each cask's location, contents and measurements in one ledger, shared by the Field App in the warehouse and the Management Portal in the office, and links them to the blender's tasting and trial-blend records. Each cask carries a UHF RFID tag. Staff walk the aisles with an RFID reader fitted with an Android device, and the tags are read in bulk.</p>
+
+      <p>Nobody is asked to buy tags or hardware before a short read check in their own warehouse or cellar. Rollouts will follow in turn as Particle design completes its own preparations.</p>
+
+      <figure class="article-figure">
+        <img src="../news-caskbarrel-img/kv-en.webp" width="1280" height="853" alt="A photo of a whisky warehouse with the CASK / BARREL name, the tagline, and screens of the Management Portal and the Field App" loading="lazy" decoding="async">
+        <figcaption>CASK / BARREL (beta): the warehouse in 3D in the Management Portal, and the home screen of the Field App. Photo: illustrative image generated with AI. Screens translated into English; all data is fictional.</figcaption>
+      </figure>
+
+      <h2>Time and records, laid down for what comes next.</h2>
+
+      <p>That is the tagline for CASK / BARREL. By "what comes next" we do not mean what a cask might sell for. We mean the record itself: the fill date, each move, each measurement, each note a blender leaves at a tasting. Built up over the years, it stays with the distillery or winery, for whoever works with those casks next.</p>
+
+      <h2>Why we built it</h2>
+
+      <p>A cask can sit for years between filling and emptying. It gets moved, and the people looking after it change. Where a long-untouched cask sits may be recorded in one person's memory and a spreadsheet, and nowhere else. A stocktake may mean reading numbers by eye, writing them on paper and checking them against the ledger back in the office. The reason a cask was chosen may stay in a blender's head. CASK / BARREL is built for those moments.</p>
+
+      <p>The record is written during work already being done: moving, counting, measuring, tasting.</p>
+
+      <figure class="article-figure">
+        <img src="../news-caskbarrel-img/photo-dunnage-clipboard.webp" width="1280" height="640" alt="A person in a warehouse writing on a clipboard in front of casks, seen from behind (illustrative image generated with AI)" loading="lazy" decoding="async">
+        <figcaption>What is noted down at the cask goes into one ledger, cask by cask. Photo: illustrative image generated with AI.</figcaption>
+      </figure>
+
+      <h2>What it does</h2>
+
+      <ul class="article-list">
+        <li>Count by walking the aisles. Tags are read in bulk, the count rises as you go, and the casks not yet read are the ones left on the list.</li>
+        <li>Find a cask. Choose it in the app and walk with the reader: the closer you get, the higher the reading on screen and the faster the beeps.</li>
+        <li>Enter a measurement once, at the cask. Volume and strength reach the Management Portal with the method and the time attached.</li>
+        <li>See locations down to rack, tier and position, with a 3D view of the warehouse. Moves can be recorded in bulk in the Management Portal, and a move can be undone.</li>
+        <li>Correct without erasing. Corrections and cancellations stay in the history, each with its reason. When a cask is not found in a stocktake, a reason is recorded and the person responsible signs it off.</li>
+        <li>Control who writes to the ledger. Sign-in to the Management Portal uses two-step verification. In the warehouse, devices and RFID readers must be approved by an administrator before they can write to the ledger. Each company's data is stored separately.</li>
+      </ul>
+
+      <figure class="article-figure">
+        <img src="../news-caskbarrel-img/app-en.webp" width="1280" height="853" alt="Three screens of the Field App: stocktake, find a cask and cask record (fictional data)" loading="lazy" decoding="async">
+        <figcaption>The Field App: a stocktake, finding a cask, and a cask's record. It runs on an Android device fitted to an RFID reader. Screens translated into English; all data is fictional.</figcaption>
+      </figure>
+
+      <h2>A read check before anything is bought</h2>
+
+      <p>How easily tags read changes with how casks are racked or stacked. So we start on site: we put test tags in your own warehouse or cellar, read the same area several times and set the results of each pass side by side. You begin where reading is shown to work. Racks that read poorly are managed with the QR code on the tag or the cask number, together with the location record. The read check itself is charged.</p>
+
+      <figure class="article-figure">
+        <img src="../caskbarrel/assets/screens/s10-read-check-grid-1788-en.webp" srcset="../caskbarrel/assets/screens/s10-read-check-grid-960-en.webp 960w, ../caskbarrel/assets/screens/s10-read-check-grid-1788-en.webp 1788w" sizes="(max-width: 52rem) 100vw, 48rem" width="1788" height="945" alt="Read check screen, with marks by rack and position for read, not read, and not measured (fictional data)" loading="lazy" decoding="async">
+        <figcaption>The screen used in the read check, marking each rack and position as read or not read. The same area is read several times and the passes are compared. Screen translated into English; all data is fictional.</figcaption>
+      </figure>
+
+      <h2>Distilleries, wineries and the blender's lab</h2>
+
+      <p>Whisky distilleries can start with one warehouse, or one section of it, and run stocktakes area by area, from the count to reasons for discrepancies and sign-off, in one flow. CASK / BARREL does not replace a production or stock system, or statutory records. It is added alongside them, starting with stocktakes and location checks.</p>
+
+      <p>Wineries can record, for each barrel, which lot it holds and every top-up: when, how many litres and from which lot. Topping up can be recorded for many barrels at once, picked by location or lot. From the time records begin, each barrel keeps its fill number and the lots of its earlier fills. Cellar practice differs from winery to winery, so we talk it through and fit the setup to yours.</p>
+
+      <figure class="article-figure">
+        <img src="../news-caskbarrel-img/photo-wine-cellar.webp" width="1280" height="640" alt="Wine barrels in two tiers in a vaulted stone cellar (illustrative image generated with AI)" loading="lazy" decoding="async">
+        <figcaption>In a winery, each barrel's lot and top-ups are recorded. Photo: illustrative image generated with AI.</figcaption>
+      </figure>
+
+      <figure class="article-figure">
+        <img src="../caskbarrel/assets/screens/s05-winery-detail-1920-en.webp" srcset="../caskbarrel/assets/screens/s05-winery-detail-960-en.webp 960w, ../caskbarrel/assets/screens/s05-winery-detail-1920-en.webp 1920w" sizes="(max-width: 52rem) 100vw, 48rem" width="1920" height="726" alt="A winery barrel&#x27;s current contents (fictional data)" loading="lazy" decoding="async">
+        <figcaption>A winery barrel's current contents: fill number, lot, previous use and measured strength. Screen translated into English; all data is fictional.</figcaption>
+      </figure>
+
+      <p>The Blending Lab is an option used with the cask ledger. Scan the QR code on a sample bottle, or enter its number, and the screen shows the cask's history and the previous tasting record. Trial blends can be copied, adjusted and compared side by side, then turned into a printed instruction sheet for the warehouse with the volume per cask and any shortfall. Daily blending notes are in development: scan a sample bottle's QR code or enter its number, and the cask's record is attached to the blender's nose and palate notes. The decision is the blender's: CASK / BARREL does not suggest blends or predict maturation. Counting sample bottles shelf by shelf and finding a single bottle are working in our test environment, and can be used from the start of a rollout. We can supply RFID tags made for liquid-filled bottles, and whether they read on your bottles is part of the read check.</p>
+
+      <figure class="article-figure">
+        <img src="../news-caskbarrel-img/photo-blending-lab.webp" width="1280" height="640" alt="Amber samples of different depths in small bottles on a bench, with a nosing glass (illustrative image generated with AI)" loading="lazy" decoding="async">
+        <figcaption>In the blender's lab, a sample bottle leads back to its cask's record. Photo: illustrative image generated with AI.</figcaption>
+      </figure>
+
+      <figure class="article-figure">
+        <img src="../caskbarrel/assets/screens/s14-lab-trials-1920-en.webp" srcset="../caskbarrel/assets/screens/s14-lab-trials-960-en.webp 960w, ../caskbarrel/assets/screens/s14-lab-trials-1920-en.webp 1920w" sizes="(max-width: 52rem) 100vw, 48rem" width="1920" height="897" alt="Blending Lab comparing trial blends (fictional data)" loading="lazy" decoding="async">
+        <figcaption>Blending Lab (optional): a trial set beside the previous trial, with each change marked. Screen translated into English; all data is fictional.</figcaption>
+      </figure>
+
+      <h2>Inviting early adopters</h2>
+
+      <p>We are inviting whisky distilleries and wineries in Japan to use CASK / BARREL during the beta.</p>
+
+      <figure class="article-figure">
+        <img src="../news-caskbarrel-img/steps-en.webp" width="1280" height="853" alt="A diagram of six steps: conversation, read check, plan, purchase, rollout, and the fee waiver for five customers once they have bought the tags and hardware" loading="lazy" decoding="async">
+        <figcaption>Six steps for early adopters, from a conversation to daily use.</figcaption>
+      </figure>
+
+      <p>It starts with a conversation about your casks, how they are stored and how large a start you have in mind. Then come the on-site read check, a plan for tags and devices, purchase and rollout. Five customers, taken in order of application, have the service fee waived for three months from the start of use, once they have bought the tags and hardware. Places are held in the order of applications for the read check. If a customer does not go on to buy after the read check, the place passes to the next in line. We will say on the product site when all five are taken.</p>
+
+      <p>The kit consists of RFID tags for casks, RFID tags for sample bottles, an RFID reader and an Android device for the app. In Japan, the RFID reader we currently offer must be registered in the user's name under Japan's radio regulations; we will guide you through the steps. The main costs are a monthly service fee, a setup fee, tags and hardware, and the read check. The service fee depends on the number of facilities, the number of devices running the Field App and whether the Blending Lab is used, not on the number of casks. The service fees are set out on the <a class="article-link" href="https://particle-design.co.jp/caskbarrel/en/pricing/">pricing page</a>. If one of the five stops after three months, there is no service fee and no setup fee. If you continue, those fees apply. Tags and hardware are paid for separately. The read check is charged, and we quote it once we know the place and the area.</p>
+
+      <p>There is a guide to the scale at which it makes sense to start. We talk it through with you, based on how many casks you have now and expect to have. Conversations can start straight away.</p>
+
+      <h2>Outside Japan</h2>
+
+      <p>For now, we are inviting distilleries and wineries in Japan. If you are elsewhere, you are welcome to talk to us. RFID readers and radio rules differ from country to country, so we look at each case individually. The Field App and Management Portal screens are currently in Japanese.</p>
+
+      <h2>About Particle design Inc.</h2>
+
+      <p>Particle design Inc. is based in Tokyo, Japan, and was founded in August 2025. Its work covers new business development and business architecture design, strategic PMO and project management, workflow design and data use, and requirements definition and implementation for IT systems and products. It also develops and provides CASK / BARREL.<br>
+        <a class="article-link" href="https://particle-design.co.jp/en/">particle-design.co.jp/en</a></p>
+
+      <h2>Contact</h2>
+
+      <p><a class="article-link" href="https://particle-design.co.jp/en/contact.html?topic=caskbarrel">Particle design Inc. contact form</a><br>
+        Under Topic, please choose "CASK / BARREL (early adopter enquiry)". If you cannot choose it, please mention "CASK / BARREL" in your message.</p>
+
+      <p class="article-note">Screens are translated into English for this release. The product itself is currently in Japanese. All data is fictional, and company names are marked "(Demo)". Screens as of November 2026.<br>
+        Photos of the warehouse, cellar and lab are illustrative images generated with AI, not real sites.<br>
+        Details are as of the date of this release. CASK / BARREL is in beta, and screens and features may change.</p>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>

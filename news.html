@@ -54,6 +54,7 @@
     transition: border-color .3s ease, transform .3s ease;
   }
   .news-card-thumb img { width: 42%; max-width: 120px; height: auto; transition: transform .35s ease; }
+  .news-card-thumb--photo img { width: 100%; max-width: none; height: 100%; object-fit: cover; }
   .news-card:hover .news-card-thumb { border-color: var(--line-mid); }
   .news-card:hover .news-card-thumb img { transform: scale(1.04); }
   .news-card-body { padding-top: 1.1rem; display: flex; flex-direction: column; gap: .6rem; }
@@ -83,6 +84,20 @@
     </div>
 
     <ul class="news-cards">
+      <li>
+        <a class="news-card" href="news-caskbarrel.html">
+          <span class="news-card-thumb news-card-thumb--photo">
+            <img src="products/cask-barrel.webp" alt="CASK / BARREL の、貯蔵庫を立体で見渡す画面（架空のデータ）" width="1200" height="576" loading="lazy">
+          </span>
+          <span class="news-card-body">
+            <span class="news-card-meta">
+              <time class="news-date" datetime="2026-12-15">2026.12.15</time>
+              <span class="news-cat">プレスリリース</span>
+            </span>
+            <span class="news-card-title">ウイスキー蒸溜所とワイナリーのための樽の管理サービス「CASK / BARREL」ベータ版を公開、アーリーアダプターを募集</span>
+          </span>
+        </a>
+      </li>
       <li>
         <a class="news-card" href="news-site-launch.html">
           <span class="news-card-thumb">
