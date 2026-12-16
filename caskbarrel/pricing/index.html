@@ -27,7 +27,7 @@
 <link rel="icon" href="../assets/brand/cask-barrel-mark-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/brand/cask-barrel-mark-180.png">
-<link rel="stylesheet" href="../assets/site.css?v=3ba13327">
+<link rel="stylesheet" href="../assets/site.css?v=fb0b0f46">
 <link rel="stylesheet" href="../assets/fonts/plex-sans-jp.css"><!-- 書体: IBM Plex Sans JP 3.0.0 の分割 woff2（400・600）。許諾は assets/fonts/OFL.txt -->
 <script src="../assets/site.js?v=787ee188"></script>
 </head>
@@ -81,27 +81,92 @@
 
 <main id="main">
 
-  <section class="hero sub on-navy" id="top" aria-labelledby="page-title">
+  <section class="hero sub low on-navy" id="top" aria-labelledby="page-title">
     <div class="shell sub-grid">
       <div>
         <p class="kicker fx">料金</p>
         <h1 class="d2" id="page-title"><span class="ib">樽の数に合わせて、</span><span class="ib">2つのプラン。</span></h1>
-        <p class="lead fx w2"><span class="ib">中身の入っている樽が</span><span class="ib">1,000本までの拠点は、</span><span class="ib">スモールプランを</span><span class="ib">選べます。</span><span class="ib">それより多い拠点は、</span><span class="ib">スタンダードプランで、</span><span class="ib">樽が何本に増えても</span><span class="ib">同じ料金です。</span><span class="ib">どちらも、</span><span class="ib">管理ポータルを</span><span class="ib">使う方の人数では</span><span class="ib">変わりません。</span></p>
-        <div class="actions fx w5">
-          <a class="btn" href="https://particle-design.co.jp/contact.html?topic=caskbarrel" data-goal="CTA Hearing Pricing">ヒアリングを申し込む</a>
-        </div>
+        <p class="lead fx w2"><span class="ib">月額は、樽の台帳と</span><span class="ib">現場アプリの合計です。</span><span class="ib">表示はすべて税別です。</span></p>
       </div>
-      <div class="from fx w7">
-        <p>いちばん小さい構成</p>
-        <p class="amt"><b>25,000</b>円／月</p>
-        <p>スモールプランの樽の台帳と、現場アプリ（端末1〜3台）。ご契約は12か月か36か月です。表示はすべて税別です。</p>
-      </div>
+      <p class="note fx w5"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span><span data-copy="fee-waiver"><span class="ib">先着5社は、</span><span class="ib">タグと機器を</span><span class="ib">ご購入いただいたうえで、</span><span class="ib">利用開始から</span><span class="ib">3か月、</span><span class="ib">サービス利用料が</span><span class="ib">無償です。</span></span><a href="../early-adopter/">募集について詳しく</a></span></p>
     </div>
   </section>
 
-  <section class="sec ground" id="fees" aria-labelledby="fees-title">
+  <section class="sec ground" id="plans" aria-labelledby="plans-title">
     <div class="shell">
-      <p class="label">サービス利用料（月あたり・税別）</p>
+      <div class="pick">
+        <div><p class="label">プランと月額（税別）</p><h2 class="d2" id="plans-title"><span class="ib">条件を選ぶと、</span><span class="ib">月額がわかります。</span></h2></div>
+        <fieldset><legend>現場アプリの端末</legend><div class="seg"><label><input class="vh" type="radio" name="dev" id="t1" checked>1〜3台</label><label><input class="vh" type="radio" name="dev" id="t2">4〜10台</label><label><input class="vh" type="radio" name="dev" id="t3">11〜20台</label></div></fieldset>
+        <fieldset><legend>ブレンディング・ラボ</legend><div class="seg"><label><input class="vh" type="radio" name="lab" id="l0" checked>使わない</label><label><input class="vh" type="radio" name="lab" id="l1">使う</label></div></fieldset>
+      </div>
+      <div class="plans">
+        <article class="plan small">
+          <div class="plan-top">
+            <p class="for">中身の入っている樽 <b>1,000本まで</b></p>
+            <h3>スモールプラン</h3>
+            <div class="v t1 l0"><p class="amt"><b>25,000</b>円／月</p><p class="year">年 300,000円</p><p class="sum"><span class="ib">樽の台帳 15,000円</span><span class="ib">＋ 現場アプリ（端末1〜3台）10,000円</span></p></div>
+            <div class="v t1 l1"><p class="amt"><b>40,000</b>円／月</p><p class="year">年 480,000円</p><p class="sum"><span class="ib">樽の台帳 15,000円</span><span class="ib">＋ 現場アプリ（端末1〜3台）10,000円</span><span class="ib">＋ ラボ 15,000円</span></p></div>
+            <div class="v t2 l0"><p class="amt"><b>40,000</b>円／月</p><p class="year">年 480,000円</p><p class="sum"><span class="ib">樽の台帳 15,000円</span><span class="ib">＋ 現場アプリ（端末4〜10台）25,000円</span></p></div>
+            <div class="v t2 l1"><p class="amt"><b>55,000</b>円／月</p><p class="year">年 660,000円</p><p class="sum"><span class="ib">樽の台帳 15,000円</span><span class="ib">＋ 現場アプリ（端末4〜10台）25,000円</span><span class="ib">＋ ラボ 15,000円</span></p></div>
+            <div class="v t3 l0"><p class="amt"><b>60,000</b>円／月</p><p class="year">年 720,000円</p><p class="sum"><span class="ib">樽の台帳 15,000円</span><span class="ib">＋ 現場アプリ（端末11〜20台）45,000円</span></p></div>
+            <div class="v t3 l1"><p class="amt"><b>75,000</b>円／月</p><p class="year">年 900,000円</p><p class="sum"><span class="ib">樽の台帳 15,000円</span><span class="ib">＋ 現場アプリ（端末11〜20台）45,000円</span><span class="ib">＋ ラボ 15,000円</span></p></div>
+          </div>
+          <table class="tiers" aria-label="スモールプランの内容">
+            <tr><th scope="row">拠点</th><td>1拠点</td></tr>
+            <tr><th scope="row">樽が増えたとき</th><td>期間中は同じ料金</td></tr>
+            <tr><th scope="row">管理ポータルの利用者</th><td>何人でも同じ料金</td></tr>
+            <tr><th scope="row">サポート</th><td>遠隔で月2時間まで</td></tr>
+            <tr><th scope="row">小さなご要望</th><td>年2件まで</td></tr>
+            <tr><th scope="row">導入</th><td>遠隔でご説明</td></tr>
+            <tr><th scope="row">12か月契約の導入費</th><td><b>100,000</b>円</td></tr>
+            <tr><th scope="row">36か月契約の導入費</th><td><b>0</b>円</td></tr>
+          </table>
+          <p class="foot">更新のときに 1,000本を超えていれば、スタンダードプランになります。</p>
+          <a class="btn" href="https://particle-design.co.jp/contact.html?topic=caskbarrel" data-goal="CTA Hearing Pricing">ヒアリングを申し込む</a>
+        </article>
+        <article class="plan std">
+          <div class="plan-top">
+            <p class="for">樽の数に <b>上限なし</b></p>
+            <h3>スタンダードプラン</h3>
+            <div class="v t1 l0"><p class="amt"><b>40,000</b>円／月</p><p class="year">年 480,000円</p><p class="sum"><span class="ib">樽の台帳 30,000円</span><span class="ib">＋ 現場アプリ（端末1〜3台）10,000円</span></p></div>
+            <div class="v t1 l1"><p class="amt"><b>55,000</b>円／月</p><p class="year">年 660,000円</p><p class="sum"><span class="ib">樽の台帳 30,000円</span><span class="ib">＋ 現場アプリ（端末1〜3台）10,000円</span><span class="ib">＋ ラボ 15,000円</span></p></div>
+            <div class="v t2 l0"><p class="amt"><b>55,000</b>円／月</p><p class="year">年 660,000円</p><p class="sum"><span class="ib">樽の台帳 30,000円</span><span class="ib">＋ 現場アプリ（端末4〜10台）25,000円</span></p></div>
+            <div class="v t2 l1"><p class="amt"><b>70,000</b>円／月</p><p class="year">年 840,000円</p><p class="sum"><span class="ib">樽の台帳 30,000円</span><span class="ib">＋ 現場アプリ（端末4〜10台）25,000円</span><span class="ib">＋ ラボ 15,000円</span></p></div>
+            <div class="v t3 l0"><p class="amt"><b>75,000</b>円／月</p><p class="year">年 900,000円</p><p class="sum"><span class="ib">樽の台帳 30,000円</span><span class="ib">＋ 現場アプリ（端末11〜20台）45,000円</span></p></div>
+            <div class="v t3 l1"><p class="amt"><b>90,000</b>円／月</p><p class="year">年 1,080,000円</p><p class="sum"><span class="ib">樽の台帳 30,000円</span><span class="ib">＋ 現場アプリ（端末11〜20台）45,000円</span><span class="ib">＋ ラボ 15,000円</span></p></div>
+          </div>
+          <table class="tiers" aria-label="スタンダードプランの内容">
+            <tr><th scope="row">拠点</th><td>1拠点から</td></tr>
+            <tr><th scope="row">樽が増えたとき</th><td>何本でも同じ料金</td></tr>
+            <tr><th scope="row">管理ポータルの利用者</th><td>何人でも同じ料金</td></tr>
+            <tr><th scope="row">サポート</th><td>遠隔で月5時間まで</td></tr>
+            <tr><th scope="row">小さなご要望</th><td>年6件まで</td></tr>
+            <tr><th scope="row">導入</th><td>現場でご説明</td></tr>
+            <tr><th scope="row">12か月契約の導入費</th><td><b>200,000</b>円</td></tr>
+            <tr><th scope="row">36か月契約の導入費</th><td><b>0</b>円</td></tr>
+          </table>
+          <p class="foot">樽が 1,000本までの拠点でも選べます。</p>
+          <a class="btn" href="https://particle-design.co.jp/contact.html?topic=caskbarrel" data-goal="CTA Hearing Pricing">ヒアリングを申し込む</a>
+        </article>
+        <article class="plan wide">
+          <div class="plan-top">
+            <p class="for">拠点が<b>2つ以上</b>、または端末が<b>21台以上</b></p>
+            <h3>構成を伺ってご案内</h3>
+          </div>
+          <div class="wide-body">
+            <p>拠点が2つ以上の場合は、スタンダードプランです。2つ目からの拠点は、樽の台帳が1拠点&nbsp;21,000円／月です。たとえば、2つの拠点で端末を4〜10台とラボを使うと、91,000円／月（年&nbsp;1,092,000円）です。</p>
+            <p>端末が21台以上の場合は、ご相談ください。</p>
+            <a class="btn ghost" href="https://particle-design.co.jp/contact.html?topic=caskbarrel" data-goal="CTA Hearing Pricing">ヒアリングを申し込む</a>
+          </div>
+        </article>
+      </div>
+      <p class="note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>タグと機器、簡易検証の費用は別です。<a href="#separate">別にかかるものを見る</a></span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="fees" aria-labelledby="fees-title">
+    <div class="shell">
+      <p class="label">月額の内訳（月あたり・税別）</p>
       <h2 class="d2" id="fees-title" data-reveal><span class="ib">3つを、</span><span class="ib">組み合わせます。</span></h2>
       <div class="fees" data-reveal>
         <div class="fee">
@@ -135,100 +200,22 @@
     </div>
   </section>
 
-  <section class="sec" id="plans" aria-labelledby="plans-title">
+  <section class="sec ground" id="contract" aria-labelledby="contract-title">
     <div class="shell">
-      <p class="label">プランの違い</p>
-      <h2 class="d2" id="plans-title" data-reveal><span class="ib">スモールと、</span><span class="ib">スタンダード。</span></h2>
-      <div class="fees two" data-reveal>
-        <div class="fee">
-          <h3>スモールプラン</h3>
-          <p>中身の入っている樽が 1,000本までの、1拠点の蒸溜所・ワイナリーに向けたプランです。</p>
-          <table class="tiers" aria-label="スモールプランの内容">
-            <tr><th scope="row">樽の台帳</th><td><b>15,000</b>円／月</td></tr>
-            <tr><th scope="row">サポート</th><td>遠隔で月2時間まで</td></tr>
-            <tr><th scope="row">小さなご要望</th><td>年2件まで</td></tr>
-            <tr><th scope="row">導入</th><td>遠隔でご説明</td></tr>
-          </table>
-          <div class="more"><p>樽の本数は、ご契約と更新のときに確かめます。空の樽は数えません。ご契約の期間中は、樽が増えても料金は変わりません。更新のときに 1,000本を超えていれば、スタンダードプランになります。</p></div>
-        </div>
-        <div class="fee">
-          <h3>スタンダードプラン</h3>
-          <p>樽の数に上限はありません。樽が何本に増えても、同じ料金です。拠点が2つ以上ある場合も、こちらです。</p>
-          <table class="tiers" aria-label="スタンダードプランの内容">
-            <tr><th scope="row">樽の台帳</th><td><b>30,000</b>円／月・1拠点</td></tr>
-            <tr><th scope="row">サポート</th><td>遠隔で月5時間まで</td></tr>
-            <tr><th scope="row">小さなご要望</th><td>年6件まで</td></tr>
-            <tr><th scope="row">導入</th><td>現場でご説明</td></tr>
-          </table>
-          <div class="more"><p>樽が 1,000本までの拠点でも、スタンダードプランを選べます。</p></div>
-        </div>
-      </div>
+      <p class="label">ご契約の条件</p>
+      <h2 class="d2" id="contract-title" data-reveal><span class="ib">12か月か、</span><span class="ib">36か月。</span></h2>
       <dl class="kit" data-reveal>
+        <div><dt>12か月のご契約</dt><dd>導入費を、初めに1回だけいただきます。スタンダードプランの額は、1拠点の額です。2つ目からの拠点の導入は、別にお見積もりします。</dd></div>
+        <div><dt>36か月のご契約</dt><dd>どちらのプランも、導入費はいただきません。途中でおやめになる場合は、いただかなかった導入費を、残りの月の割合でいただきます。</dd></div>
+        <div><dt>導入費に含むもの</dt><dd>初期設定と、いまお使いの樽の一覧の取り込み、使い方のご説明を含みます。ご説明は、スモールプランは遠隔で、スタンダードプランは現場で行います。</dd></div>
+        <div><dt>樽の本数</dt><dd>スモールプランでは、中身の入っている樽の本数を、ご契約と更新のときに確かめます。空の樽は数えません。ご契約の期間中は、樽が増えても料金は変わりません。更新のときに 1,000本を超えていれば、スタンダードプランになります。</dd></div>
         <div><dt>小さなご要望</dt><dd>画面の文言や項目の足し引きなどです。プランに含む件数を超える分は、1件 40,000円です。それより大きな開発は、別にお見積もりします。どこまでを小さなご要望とするかは、ご契約の前に書面でお示しします。</dd></div>
-        <div><dt>使う方の人数</dt><dd>どちらのプランも、管理ポータルを使う方の人数では、料金は変わりません。</dd></div>
+        <div><dt>書面でのご案内</dt><dd>ご契約の条件は、ご契約の前に書面でお示しします。</dd></div>
       </dl>
     </div>
   </section>
 
-  <section class="sec ground" id="contract" aria-labelledby="contract-title">
-    <div class="shell">
-      <p class="label">ご契約</p>
-      <h2 class="d2" id="contract-title" data-reveal><span class="ib">12か月か、</span><span class="ib">36か月。</span></h2>
-      <div class="fees two" data-reveal>
-        <div class="fee">
-          <h3>12か月のご契約</h3>
-          <table class="tiers" aria-label="プランごとの導入費">
-            <tr><th scope="row">スモールプラン</th><td>導入費 <b>100,000</b>円</td></tr>
-            <tr><th scope="row">スタンダードプラン</th><td>導入費 <b>200,000</b>円</td></tr>
-          </table>
-          <p>初めに1回だけいただきます。初期設定と、いまお使いの樽の一覧の取り込み、使い方のご説明を含みます。ご説明は、スモールプランは遠隔で、スタンダードプランは現場で行います。</p>
-          <div class="more"><p>スタンダードプランの額は、1拠点の額です。2つ目からの拠点の導入は、別にお見積もりします。</p></div>
-        </div>
-        <div class="fee">
-          <h3>36か月のご契約</h3>
-          <p class="amt">導入費 <b>0</b>円</p>
-          <p>どちらのプランも、導入費はいただきません。途中でおやめになる場合は、いただかなかった導入費を、残りの月の割合でいただきます。</p>
-          <div class="more"><p>ご契約の条件は、ご契約の前に書面でお示しします。</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="examples" aria-labelledby="examples-title">
-    <div class="shell">
-      <p class="label">計算の例（税別）</p>
-      <h2 class="d2" id="examples-title" data-reveal><span class="ib">たとえば、</span><span class="ib">この4つの形。</span></h2>
-      <div class="fees two" data-reveal>
-        <div class="fee">
-          <h3>スモールプランで始める</h3>
-          <p>樽の台帳（スモールプラン）と、現場アプリ（端末1〜3台）。</p>
-          <p class="amt"><b>25,000</b>円／月</p>
-          <div class="more"><p>年 300,000円</p></div>
-        </div>
-        <div class="fee">
-          <h3>スタンダードプランで</h3>
-          <p>樽の台帳（スタンダードプラン・1拠点）と、現場アプリ（端末1〜3台）。</p>
-          <p class="amt"><b>40,000</b>円／月</p>
-          <div class="more"><p>年 480,000円</p></div>
-        </div>
-        <div class="fee">
-          <h3>ラボも使う</h3>
-          <p>樽の台帳（スタンダードプラン・1拠点）と、現場アプリ（端末1〜3台）、ブレンディング・ラボ。</p>
-          <p class="amt"><b>55,000</b>円／月</p>
-          <div class="more"><p>年 660,000円</p></div>
-        </div>
-        <div class="fee">
-          <h3>2つの拠点で</h3>
-          <p>樽の台帳（スタンダードプラン・2拠点）と、現場アプリ（端末4〜10台）、ブレンディング・ラボ。</p>
-          <p class="amt"><b>91,000</b>円／月</p>
-          <div class="more"><p>年 1,092,000円</p></div>
-        </div>
-      </div>
-      <p class="note" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>12か月のご契約では、このほかに導入費が初めに1回かかります。タグと機器、簡易検証は別です。</span></p>
-    </div>
-  </section>
-
-  <section class="sec ground" id="separate" aria-labelledby="separate-title">
+  <section class="sec" id="separate" aria-labelledby="separate-title">
     <div class="shell">
       <p class="label">別にかかるもの</p>
       <h2 class="d2" id="separate-title" data-reveal><span class="ib">タグと機器、</span><span class="ib">簡易検証。</span></h2>
@@ -237,17 +224,10 @@
         <div><dt>RFIDリーダーと Android 端末</dt><dd>動作を確かめた機種をご案内し、販売店からご購入いただきます。いまご案内している RFIDリーダーは、使う方の名義で無線局の登録が要ります。手順はご案内します。</dd></div>
         <div><dt>簡易検証</dt><dd><span data-copy="trial-fee"><span class="ib">簡易検証は</span><span class="ib">有償です。</span><span class="ib">費用は、</span><span class="ib">場所と範囲を</span><span class="ib">伺ってから</span><span class="ib">ご案内します。</span></span></dd></div>
       </dl>
-      <div class="offer" data-reveal>
-        <div>
-          <h3>アーリーアダプターの募集（先着5社）</h3>
-          <p><span data-copy="fee-waiver"><span class="ib">先着5社は、</span><span class="ib">タグと機器を</span><span class="ib">ご購入いただいたうえで、</span><span class="ib">利用開始から</span><span class="ib">3か月、</span><span class="ib">サービス利用料が</span><span class="ib">無償です。</span></span>続けるかどうかは、3か月が終わる前に決めていただきます。</p>
-        </div>
-        <a class="btn ghost" href="../early-adopter/">募集について詳しく<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
     </div>
   </section>
 
-  <section class="sec page-faq" id="faq" aria-labelledby="faq-title">
+  <section class="sec ground page-faq" id="faq" aria-labelledby="faq-title">
     <div class="shell">
       <h2 class="d2" id="faq-title">料金についての質問</h2>
       <div class="faq">

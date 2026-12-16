@@ -515,27 +515,48 @@ html[lang="en"] body{letter-spacing:.01em;line-height:1.75}
 html[lang="en"] :is(.d1,.d2,.d3,.q,.t-k,h3){letter-spacing:.01em}
 html[lang="en"] .ib{display:inline}
 
-/* 料金のページ（2026-12）。金額は料金のページだけに書く */
-.from{padding:clamp(22px,3vw,34px);border:1px solid rgba(255,255,255,.22);border-radius:16px;background:rgba(255,255,255,.05);color:var(--on-soft)}
-.from p{font-size:15px;line-height:1.8}
-.amt{margin-top:12px;font-size:15px;line-height:1.5;color:var(--ink2)}
-.amt b{font-size:clamp(30px,3vw,38px);font-weight:600;letter-spacing:.02em;color:var(--ink);font-feature-settings:"tnum"}
-.on-navy .amt{color:var(--on-soft)}
-.on-navy .amt b{color:#fff}
+/* 料金のページ（2026-12）。金額は料金のページだけに書く。月額（.v）は組み合わせごとに HTML に書き、選んだ物だけを見せる（計算しない） */
+.hero.low{padding-bottom:clamp(36px,4vw,52px)}
+#plans{padding-top:clamp(36px,4vw,52px)}
+.pick{display:flex;flex-wrap:wrap;align-items:end;gap:18px 32px;margin-bottom:24px}
+.pick>div{margin-right:auto}
+.pick .d2{margin-top:10px;font-size:clamp(23px,2.4vw,31px)}
+.pick fieldset{min-width:0;margin:0;padding:0;border:0}
+.pick legend{padding:0;font-size:15px;font-weight:600;color:var(--navy)}
+.seg{display:flex;margin-top:8px;padding:4px;border:1px solid var(--line2);border-radius:12px;background:#fff}
+.seg label{position:relative;display:flex;align-items:center;min-height:44px;padding:6px clamp(14px,2vw,24px);border-radius:8px;font-size:15px;line-height:1.5;white-space:nowrap;cursor:pointer}
+.seg label:has(:checked){background:var(--navy);color:#fff;font-weight:600}
+.seg label:has(:focus-visible){outline:3px solid var(--navy);outline-offset:3px}
+#plans:has(#t1:checked) .v:not(.t1),#plans:has(#t2:checked) .v:not(.t2),#plans:has(#t3:checked) .v:not(.t3),#plans:has(#l0:checked) .l1,#plans:has(#l1:checked) .l0{display:none}
+@supports not selector(:has(a)){.pick,.v:not(.t1),.l1{display:none}}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan{display:flex;flex-direction:column;border:1px solid var(--line2);border-radius:14px;background:#fff;overflow:hidden}
+.plan-top{padding:0 20px 20px;background:var(--navy2);color:#fff;text-align:center}
+.std .plan-top{background:var(--navy)}
+.for{margin:0 -20px;padding:9px 20px;background:rgba(255,255,255,.12);font-size:15px;line-height:1.6}
+.plan h3{margin-top:16px;font-size:19px;letter-spacing:.05em}
+.amt{font-size:15px;line-height:1.5}
+.amt b{font-size:clamp(30px,3vw,38px);font-weight:600;letter-spacing:.02em;font-feature-settings:"tnum"}
+.plan .amt b{font-size:clamp(42px,4.6vw,58px);line-height:1.25}
+.year{font-size:16px;line-height:1.6}
+.sum{display:grid;align-content:center;justify-content:center;min-height:4.8em;margin-top:8px;font-size:14px;line-height:1.6;color:var(--on-soft)}
+.plan .tiers{width:auto;margin:8px 24px 0}
+.plan .tiers td{padding-left:12px;white-space:normal}
+.plan .foot{margin:12px 24px 18px;font-size:14px;line-height:1.7;color:var(--muted)}
+.plan>.btn{margin:auto 24px 24px}
+.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.wide .plan-top{display:grid;align-content:center;padding:20px;background:var(--deep)}
+.wide .for{margin:0;padding:0;background:none}
+.wide h3{margin-top:6px}
+.wide-body{padding:22px 24px;font-size:15px;line-height:1.8;color:var(--ink2)}
+.wide-body .btn{margin-top:14px}
 .fees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
-.fees.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .fee{display:flex;flex-direction:column;padding:26px 24px;background:#fff;border:1px solid var(--line);border-radius:14px}
 .fee h3{font-size:18px;letter-spacing:.05em;color:var(--navy)}
-.fee>p:not(.amt),.fee li{margin-top:12px;font-size:15px;line-height:1.8;color:var(--ink2)}
-.fee ul{margin:0;padding-left:1.2em}
-.fee li{margin-top:6px}
-.fee .more{margin-top:auto;padding-top:14px}
-.fee .more p,.fee .more{font-size:14px;color:var(--muted)}
+.fee>p{margin-top:12px;font-size:15px;line-height:1.8;color:var(--ink2)}
+.fee .more{margin-top:auto;padding-top:14px;font-size:14px;color:var(--muted)}
 .tiers{width:100%;margin-top:14px;border-collapse:collapse;font-size:15px;line-height:1.6}
 .tiers th,.tiers td{padding:9px 0;border-bottom:1px solid var(--line);font-weight:400;text-align:left}
 .tiers td{text-align:right;color:var(--ink);font-feature-settings:"tnum";white-space:nowrap}
 .tiers td b{font-weight:600}
-.offer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;margin-top:48px;padding:clamp(22px,3vw,34px);border:1.5px solid var(--amber-l);border-radius:16px;background:#fff}
-.offer h3{font-size:clamp(18px,1.7vw,22px);color:var(--navy)}
-.offer p{margin-top:8px;color:var(--ink2)}
-@media (max-width:899px){.fees,.fees.two,.offer{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:899px){.fees,.plans,.wide{grid-template-columns:minmax(0,1fr)}}
